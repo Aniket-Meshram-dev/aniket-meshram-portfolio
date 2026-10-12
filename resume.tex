@@ -1,150 +1,131 @@
 %------------------------------------------------------------------------------
-% ATS-Optimized Resume (100% ATS-Parsable) — Universal pdfLaTeX & XeLaTeX
-% Candidate : Aniket Meshram
-% Order     : Summary -> Skills -> Projects -> Education -> Certifications & Achievements
-% License   : MIT
+% One-page A4 resume (ATS-optimised) - Software Engineering Intern
+% Compile : pdfLaTeX on Overleaf
 %------------------------------------------------------------------------------
 
-\documentclass[letterpaper,10pt]{article}
+\documentclass[a4paper,10pt]{article}
 
-\usepackage{iftex}
-\ifPDFTeX
-  \usepackage[T1]{fontenc}
-  \usepackage[utf8]{inputenc}
-  \usepackage{tgtermes} % Times-compatible ATS font for pdfLaTeX (default Overleaf engine)
-\else
-  \usepackage{fontspec}
-  \setmainfont{TeX Gyre Termes} % OpenType Times font for XeLaTeX / LuaLaTeX
-\fi
-
-\usepackage[empty]{fullpage}
+\usepackage{cmap}              % ATS: correct text extraction (must load before fontenc)
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgtermes}
+\usepackage[a4paper, top=0.44in, bottom=0.44in, left=0.48in, right=0.48in]{geometry}
 \usepackage{titlesec}
-\usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{enumitem}
-\usepackage{fontawesome5}
+\usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
-\usepackage[letterpaper, top=0.38in, bottom=0.38in, left=0.52in, right=0.52in]{geometry}
+
+% ATS: map glyphs (incl. ligatures like fi/ff) to Unicode
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{linkblue}{RGB}{11, 85, 159}
+\hypersetup{
+  colorlinks=true, linkcolor=linkblue, urlcolor=linkblue,
+  pdftitle={Aniket Meshram - Resume},
+  pdfauthor={Aniket Meshram}
+}
 
 \pagestyle{empty}
 \raggedbottom
 \raggedright
 \setlength{\parindent}{0pt}
-\setlength{\tabcolsep}{0in}
 
-% Clean, prominent section headings with clear visible distance between sections
-\titleformat{\section}{\normalsize\bfseries\scshape}{}{0em}{}[\vspace{1pt}\titlerule]
-\titlespacing{\section}{0pt}{10pt}{3.5pt}
+\titleformat{\section}{\normalsize\bfseries}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing{\section}{0pt}{6.5pt}{2.5pt}
 
-% Reusable list environments with comfortable line spacing
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, topsep=1.5pt, itemsep=2.0pt, parsep=0pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{3pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, topsep=1.0pt, itemsep=1.2pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2.0pt}}
 
-% Heading line: Title on left, Date on right (reads left-to-right cleanly for ATS parsers)
-\newcommand{\resumeHeading}[2]{%
-  \noindent\textbf{#1}\hfill\textbf{#2}\par
-}
-% Subheading line: Subtitle on left, Location/Links on right
-\newcommand{\resumeSubHeading}[2]{%
-  \noindent\textit{#1}\hfill\textit{#2}\par
-}
-
-% Clean vertical separator that works in both text & math modes
+\newcommand{\resumeHeading}[2]{\noindent\textbf{#1}\hfill\textbf{#2}\par}
+\newcommand{\resumeSubHeading}[2]{\noindent\textit{#1}\hfill\textit{#2}\par}
 \newcommand{\sep}{\hspace{3pt}$|$\hspace{3pt}}
 
 \begin{document}
-\small
 
 %---------------------------------------------------------------------
-% HEADER — Spacious, ATS-safe, clean links with icons
+% HEADER (full URLs visible for ATS)
 %---------------------------------------------------------------------
 \begin{center}
-    {\huge \bfseries Aniket Meshram}\par
+    {\LARGE \textbf{Aniket Meshram}}\par
     \vspace{2.5pt}
-    {\normalsize Software Engineer \& Full-Stack Developer}\par
-    \vspace{3.5pt}
-    \small
-    \faMapMarkerAlt\hspace{3pt}Amravati, Maharashtra, India \sep
-    \faPhone\hspace{3pt}+91 7028143749 \sep
-    \href{mailto:aniketmeshram445@gmail.com}{\faEnvelope\hspace{3pt}aniketmeshram445@gmail.com}\par
-    \vspace{2.5pt}
-    \href{https://www.linkedin.com/in/aniket-meshram-dev/}{\faLinkedin\hspace{3pt}linkedin.com/in/aniket-meshram-dev} \sep
-    \href{https://github.com/Aniket-Meshram-dev}{\faGithub\hspace{3pt}github.com/Aniket-Meshram-dev}
+    Amravati, Maharashtra, India \sep +91 7028143749 \sep \href{mailto:aniketmeshram445@gmail.com}{aniketmeshram445@gmail.com}\par
+    \vspace{2.0pt}
+    \href{https://www.linkedin.com/in/aniket-meshram-dev/}{linkedin.com/in/aniket-meshram-dev} \sep
+    \href{https://github.com/Aniket-Meshram-dev}{github.com/Aniket-Meshram-dev}
 \end{center}
-\vspace{2pt}
+\vspace{-3pt}
 
 %---------------------------------------------------------------------
-% 1. PROFESSIONAL SUMMARY
+% SUMMARY
 %---------------------------------------------------------------------
-\section{Professional Summary}
-Software Engineer and Full-Stack Developer with strong foundations in Data Structures, Algorithms, and Java/Spring Boot. Experienced in architecting production web apps and AI platforms using React, Next.js, TypeScript, and Node.js. Demonstrates engineering discipline with 150+ GitHub contributions and an 8.5 CGPA in B.Tech Computer Science and Business Systems.
+\section{SUMMARY}
+Third-year Computer Science and Business Systems undergraduate (8.5 CGPA) with foundational knowledge of Object-Oriented Programming, Data Structures \& Algorithms, and Core Java. Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL to apply academic learning in working projects. Eager to learn, adapt, and contribute to software projects as an engineering intern.
 
 %---------------------------------------------------------------------
-% 2. TECHNICAL SKILLS
+% EDUCATION
 %---------------------------------------------------------------------
-\section{Technical Skills}
-\textbf{Languages:} Java (OOP, Collections, Multithreading), TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3 \par
-\vspace{2pt}
-\textbf{Frontend:} React 19, Next.js 16, Vite, Tailwind CSS, Redux Toolkit, Zustand, Monaco Editor, React Flow, Chart.js \par
-\vspace{2pt}
-\textbf{Backend \& Cloud:} Node.js, Express, Spring Boot 3, RESTful APIs, WebSockets, PostgreSQL, Neon, Supabase, Docker, Vercel \par
-\vspace{2pt}
-\textbf{Developer Tools \& AI:} Groq LPU (Llama 3.3 70B), Google Gemini, Cloudinary AI, Git, GitHub, Postman, Prisma ORM, Stripe
+\section{EDUCATION}
+\resumeHeading{KIT's College of Engineering, Kolhapur (Autonomous)}{Kolhapur, Maharashtra}
+\resumeSubHeading{Bachelor of Technology in Computer Science and Business Systems}{2023 -- 2027}
+\vspace{1.5pt}
+\noindent\textbf{CGPA:} 8.5 / 10.0\par
+\vspace{3.5pt}
+\resumeHeading{Higher Secondary Certificate (Class XII, Science)}{2023}
+\resumeSubHeading{Maharashtra State Board}{Score: 68.17\%}
+\vspace{2.5pt}
+\resumeHeading{Secondary School Certificate (Class X)}{2020}
+\resumeSubHeading{Central Board of Secondary Education (CBSE)}{Score: 76.00\%}
 
 %---------------------------------------------------------------------
-% 3. FEATURED TECHNICAL PROJECTS
+% SKILLS
 %---------------------------------------------------------------------
-\section{Featured Technical Projects}
+\section{TECHNICAL SKILLS}
+\noindent\textbf{Core CS:} Object-Oriented Programming (OOP), Data Structures \& Algorithms (Basics), DBMS, Operating Systems, Computer Networks\par
+\vspace{2pt}
+\noindent\textbf{Programming Languages:} Java (Core Java, OOP, Collections Basics), C++, JavaScript (ES6+), TypeScript, SQL\par
+\vspace{2pt}
+\noindent\textbf{Backend \& Databases:} Spring Boot (Basics), Node.js, Express, REST APIs, WebSockets, PostgreSQL, Hibernate/JPA basics\par
+\vspace{2pt}
+\noindent\textbf{Frontend:} React, Next.js, HTML5, CSS3, Tailwind CSS, Redux Toolkit, Zustand, Monaco Editor\par
+\vspace{2pt}
+\noindent\textbf{Developer Tools:} Git, GitHub, VS Code, Postman, Linux basics, Groq and Gemini APIs\par
+
+%---------------------------------------------------------------------
+% PROJECTS
+%---------------------------------------------------------------------
+\section{PROJECTS}
+
+\resumeHeading{NexPOS --- Multi-Branch Retail Point of Sale System}{2025 -- 2026}
+\resumeSubHeading{Java 17, Spring Boot, PostgreSQL, WebSockets, React, Redux Toolkit}{\href{https://pos-system-97v.pages.dev/}{Live Demo} \sep \href{https://github.com/Aniket-Meshram-dev/POS-SYSTEM}{GitHub}}
+\resumeItemListStart
+  \item Built a desktop retail billing web application using Java, Spring Boot, React, and PostgreSQL to manage product inventory and process customer checkout carts.
+  \item Added support for USB barcode scanner input and keyboard shortcuts (F1--F8) for quick item addition, basic role-based access, and printable receipt generation.
+  \item Implemented a Park \& Recall FIFO queue to suspend active transactions to PostgreSQL and multi-branch inventory sync with optimistic locking to prevent stock overselling.
+\resumeItemListEnd
 
 \resumeHeading{NexLearn AI --- Autonomous AI Learning Platform}{2026}
-\resumeSubHeading{Next.js 16, React 19, TypeScript, Prisma, Neon PostgreSQL, Groq LPU, Gemini Flash}{Live Demo \& GitHub}
+\resumeSubHeading{Next.js, React, TypeScript, Prisma ORM, PostgreSQL, Groq, Gemini}{\href{https://nexlearn-ai-tan.vercel.app/}{Live Demo} \sep \href{https://github.com/Aniket-Meshram-dev/NexLearn-AI}{GitHub}}
 \resumeItemListStart
-  \item Built an autonomous course synthesis engine generating multi-module curricula and adaptive quizzes in under 2 seconds using dual-engine LLM cascades (Groq Llama 3.3 70B and Gemini Flash) with Zod runtime validation.
-  \item Integrated in-browser Monaco code sandboxes for live JavaScript and Python execution, dynamic React Flow mindmaps with ELK.js, SuperMemo SM-2 spaced repetition decks, and SHA-256 verifiable QR certificates.
-  \item \textbf{Live Demo}: \href{https://nexlearn-ai-tan.vercel.app/}{\faExternalLinkAlt\hspace{2pt}nexlearn-ai-tan.vercel.app} \sep \textbf{GitHub}: \href{https://github.com/Aniket-Meshram-dev/NexLearn-AI}{\faGithub\hspace{2pt}github.com/Aniket-Meshram-dev/NexLearn-AI}
-\resumeItemListEnd
-\vspace{2pt}
-
-\resumeHeading{CoinNova --- Cryptocurrency Trading Terminal \& AI Behavioral Finance}{2025 -- 2026}
-\resumeSubHeading{React 19, Vite, TypeScript, Tailwind CSS, Zustand, Binance WebSockets, Node.js, Express, PostgreSQL}{Live Demo \& GitHub}
-\resumeItemListStart
-  \item Engineered a full-stack paper-trading terminal with a \$100,000 virtual balance, sub-second Binance WebSocket ticker streams, and an in-memory matching engine supporting Limit, Market, and Stop-Loss orders.
-  \item Built an AI behavioral finance profiler across 6 archetypes (detecting FOMO buying and panic selling), a trade replay simulator, and zero-gas P2P transfers secured by 6-digit PIN vaults.
-  \item \textbf{Live Terminal}: \href{https://coinnova-trading.pages.dev/}{\faExternalLinkAlt\hspace{2pt}coinnova-trading.pages.dev} \sep \textbf{GitHub}: \href{https://github.com/Aniket-Meshram-dev/CoinNova-Trading-Platform}{\faGithub\hspace{2pt}github.com/Aniket-Meshram-dev/CoinNova-Trading-Platform}
-\resumeItemListEnd
-\vspace{2pt}
-
-\resumeHeading{Visionary.ai --- Multi-Model Generative AI \& Career Engineering Suite}{2025}
-\resumeSubHeading{React 19, Vite, Tailwind CSS, Express, Node.js, Supabase PostgreSQL, Groq LPU, Gemini OCR, Stripe}{Live Demo \& GitHub}
-\resumeItemListStart
-  \item Architected real-time Server-Sent Events (SSE) AI article generation with streaming markdown, outline staging, and multi-source content summarizer (YouTube, web URLs, PDFs) into Mermaid.js mindmaps.
-  \item Engineered an ATS resume auditor parsing PDFs via Gemini multimodal OCR with 0--100 rubric scoring, added Cloudinary AI photo inpainting, and integrated multi-currency Stripe and Razorpay payment gateways.
-  \item \textbf{Live App}: \href{https://visionary-nextgen-ai.pages.dev/}{\faExternalLinkAlt\hspace{2pt}visionary-nextgen-ai.pages.dev} \sep \textbf{GitHub}: \href{https://github.com/Aniket-Meshram-dev/Visionary-AI}{\faGithub\hspace{2pt}github.com/Aniket-Meshram-dev/Visionary-AI}
+  \item Developed an educational web application using Next.js and PostgreSQL that generates structured course roadmaps and topic quizzes using Groq and Gemini APIs.
+  \item Integrated an in-browser code editor (Monaco) to practice interactive programming exercises, flashcards for revision, and downloadable completion certificates.
+  \item Architected dual-engine AI fallback cascades (Groq LPU \& Gemini) with Zod validation, and issued cryptographically verifiable completion certificates with dynamic QR code authentication.
 \resumeItemListEnd
 
-%---------------------------------------------------------------------
-% 4. EDUCATION
-%---------------------------------------------------------------------
-\section{Education}
-
-\resumeHeading{Kolhapur Institute of Technology's College of Engineering (Autonomous)}{2023 -- 2027}
-\resumeSubHeading{Bachelor of Technology in Computer Science and Business Systems, CGPA: 8.5 / 10.0}{Kolhapur, Maharashtra}
-
-\vspace{3pt}
-\resumeHeading{Higher Secondary Certificate (HSC) --- Class XII (Science)}{2022 -- 2023}
-\resumeSubHeading{Maharashtra State Board \sep Score: \textbf{68.17\%}}{Maharashtra, India}
-
-\vspace{3pt}
-\resumeHeading{Secondary School Certificate (SSC) --- Class X}{2019 -- 2020}
-\resumeSubHeading{Maharashtra State Board \sep Score: \textbf{76.00\%}}{Maharashtra, India}
-
-%---------------------------------------------------------------------
-% 5. CERTIFICATIONS AND ACHIEVEMENTS
-%---------------------------------------------------------------------
-\section{Certifications and Achievements}
+\resumeHeading{CoinNova --- Crypto Paper-Trading Terminal}{2025 -- 2026}
+\resumeSubHeading{React, TypeScript, Zustand, Node.js, Express, PostgreSQL, Binance WebSockets}{\href{https://coinnova-trading.pages.dev/dashboard}{Live Demo} \sep \href{https://github.com/Aniket-Meshram-dev/CoinNova-Trading-Platform}{GitHub}}
 \resumeItemListStart
-  \item \textbf{Amazon (Coursera Verified)}: Data Structures and Algorithms (\href{https://coursera.org/verify/IDCYTHLNQSHQ}{IDCYTHLNQSHQ}), Programming with Java (\href{https://coursera.org/verify/V1HZOR69ITZ1}{V1HZOR69ITZ1}), Introduction to Software Development (\href{https://coursera.org/verify/VEWZUQ30XVNG}{VEWZUQ30XVNG}).
-  \item \textbf{Technical Certifications}: Google for Developers AI-ML (\textbf{Grade O - Outstanding}), EduSkills Java Full Stack (\textbf{Grade O - Outstanding}), Palo Alto Networks Cybersecurity (\textbf{Grade B - Good}), Infosys Springboard HTML5 and CSS3.
-  \item \textbf{Open-Source Contributions}: \faGithub\hspace{2pt}Active contributor on GitHub with 150+ contributions in 2026 across 6 public repositories, building and maintaining autonomous AI and full-stack web platforms.
+  \item Created a cryptocurrency practice trading web app with a \$100,000 virtual balance and live market price tickers streamed via Binance WebSockets.
+  \item Implemented basic Market and Limit order simulation, a simple trade history chart viewer, and an internal virtual transfer feature between accounts.
+  \item Engineered an order matching engine for Market and Limit trades with atomic PostgreSQL settlement, and secured internal P2P transfers using 6-digit cryptographic PIN verification.
+\resumeItemListEnd
+
+\resumeHeading{Visionary.ai --- Generative AI \& Career Suite}{2025}
+\resumeSubHeading{React, Node.js, Express, Supabase PostgreSQL, Groq, Gemini OCR, Stripe}{\href{https://visionary-nextgen-ai.pages.dev/}{Live Demo} \sep \href{https://github.com/Aniket-Meshram-dev/Visionary-AI}{GitHub}}
+\resumeItemListStart
+  \item Built a full-stack web application exploring generative AI tools, including streaming article generation and summarization for YouTube links and PDF files.
+  \item Created a simple resume reviewer checking uploaded PDFs against job descriptions with scoring feedback, and integrated basic payment gateway checkout.
+  \item Integrated Server-Sent Events (SSE) for low-latency streaming text output and dual-currency billing (Stripe \& Razorpay) with HMAC webhook signature verification.
 \resumeItemListEnd
 
 \end{document}

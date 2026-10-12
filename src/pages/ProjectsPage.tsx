@@ -917,8 +917,8 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
               </a>
             )}
             <a
-              href="/Aniket_Resume.pdf"
-              download="Aniket_Resume.pdf"
+              href="/Aniket_Meshram_Resume.pdf"
+              download="Aniket_Meshram_Resume.pdf"
               className="px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold text-sm transition-colors flex items-center gap-2 cursor-pointer active:scale-95"
             >
               <svg className="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">

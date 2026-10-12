@@ -653,13 +653,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
           {/* Recruiter Quick Access: "Download CV / Resume 📄" */}
           <Magnetic strength={0.4} innerParallax>
             <a
-              href="/Aniket_Resume.pdf"
-              download="Aniket_Resume.pdf"
+              href="/Aniket_Meshram_Resume.pdf"
+              download="Aniket_Meshram_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative inline-flex items-center gap-1.5 sm:gap-2 px-4 py-2.5 sm:px-5 sm:py-3 rounded-full bg-white/[0.05] hover:bg-emerald-500/10 border border-white/15 hover:border-emerald-400/40 text-zinc-200 hover:text-white font-semibold text-xs sm:text-sm tracking-wide backdrop-blur-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 shadow-sm hover:shadow-[0_0_22px_rgba(16,185,129,0.3)] select-none overflow-hidden"
               data-cursor="pointer"
-              title="Download CV / Resume (PDF)"
+              title="Download Resume (PDF)"
             >
               {/* Circular Icon Badge with Download Arrow */}
               <div className="flex items-center justify-center w-4.5 h-4.5 sm:w-5 sm:h-5 rounded-full bg-emerald-500/20 group-hover:bg-emerald-400/30 text-emerald-400 group-hover:text-emerald-300 transition-colors shrink-0">

@@ -116,8 +116,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     },
     {
       label: 'Resume (PDF)',
-      href: '/Aniket_Resume.pdf',
-      download: 'Aniket_Resume.pdf',
+      href: '/Aniket_Meshram_Resume.pdf',
+      download: 'Aniket_Meshram_Resume.pdf',
       icon: <FileText className="w-4 h-4 text-emerald-400" />,
     },
   ];
@@ -220,8 +220,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
                           Direct Document
                         </p>
                         <a
-                          href="/Aniket_Resume.pdf"
-                          download="Aniket_Resume.pdf"
+                          href="/Aniket_Meshram_Resume.pdf"
+                          download="Aniket_Meshram_Resume.pdf"
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={onClose}
@@ -232,10 +232,10 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
                           </div>
                           <div className="flex-1 min-w-0">
                             <h4 className="text-sm font-semibold text-white group-hover:text-emerald-300 transition-colors truncate">
-                              Aniket Pravin Meshram — Resume (PDF)
+                              Aniket Meshram — Resume (PDF)
                             </h4>
                             <p className="text-xs text-emerald-300/80 truncate">
-                              Download official ATS Resume · Software Engineer · 141 KB
+                              Download official ATS Resume · Software Engineering Intern · 104 KB
                             </p>
                           </div>
                           <ArrowUpRight className="w-4 h-4 text-emerald-400 group-hover:translate-x-0.5 transition-transform" />

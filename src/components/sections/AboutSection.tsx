@@ -795,7 +795,7 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                         {isHindi ? 'बी.टेक - कंप्यूटर साइंस एंड बिजनेस सिस्टम्स' : 'B.Tech in Computer Science & Business Systems'}
                       </p>
                       <p className="text-[11px] text-[var(--color-text-tertiary)] mt-0.5">
-                        {isHindi ? "के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर" : "KIT's College of Engineering, Kolhapur"}
+                        {isHindi ? "के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त)" : "KIT's College of Engineering, Kolhapur (Autonomous)"}
                       </p>
                     </div>
                     <span className="text-[10px] font-mono font-medium text-[var(--color-text-tertiary)] shrink-0 bg-[var(--color-bg)]/80 px-1.5 py-0.5 rounded border border-[var(--color-border)]/50">
@@ -810,19 +810,19 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                   </div>
                 </div>
 
-                {/* 2. Higher Secondary Certificate (HSC) (2022 – 2023) */}
+                {/* 2. Higher Secondary Certificate (Class XII, Science) (2023) */}
                 <div className="p-3 rounded-xl bg-[var(--color-bg-secondary)] border border-[var(--color-border)]/60 hover:border-[var(--color-border)] transition-colors">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <p className="text-xs font-bold text-[var(--color-text)] leading-tight">
-                        {isHindi ? 'उच्च माध्यमिक प्रमाणपत्र (HSC)' : 'Higher Secondary Certificate (HSC)'}
+                        {isHindi ? 'उच्च माध्यमिक प्रमाणपत्र (कक्षा XII, विज्ञान)' : 'Higher Secondary Certificate (Class XII, Science)'}
                       </p>
                       <p className="text-[11px] text-[var(--color-text-tertiary)] mt-0.5">
-                        {isHindi ? 'उच्च माध्यमिक शिक्षा • विज्ञान' : 'Higher Secondary Education • Science'}
+                        {isHindi ? 'महाराष्ट्र राज्य माध्यमिक व उच्च माध्यमिक शिक्षण मंडळ' : 'Maharashtra State Board'}
                       </p>
                     </div>
                     <span className="text-[10px] font-mono font-medium text-[var(--color-text-tertiary)] shrink-0 bg-[var(--color-bg)]/80 px-1.5 py-0.5 rounded border border-[var(--color-border)]/50">
-                      2022 – 2023
+                      2023
                     </span>
                   </div>
                   <div className="mt-2 pt-2 border-t border-[var(--color-border)]/40 flex items-center justify-between">
@@ -833,25 +833,25 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                   </div>
                 </div>
 
-                {/* 3. Secondary School Certificate (SSC) (2019 – 2020) */}
+                {/* 3. Secondary School Certificate (Class X) (2020) */}
                 <div className="p-3 rounded-xl bg-[var(--color-bg-secondary)] border border-[var(--color-border)]/60 hover:border-[var(--color-border)] transition-colors">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <p className="text-xs font-bold text-[var(--color-text)] leading-tight">
-                        {isHindi ? 'माध्यमिक विद्यालय प्रमाणपत्र (SSC)' : 'Secondary School Certificate (SSC)'}
+                        {isHindi ? 'माध्यमिक विद्यालय प्रमाणपत्र (कक्षा X)' : 'Secondary School Certificate (Class X)'}
                       </p>
                       <p className="text-[11px] text-[var(--color-text-tertiary)] mt-0.5">
-                        {isHindi ? 'माध्यमिक विद्यालय' : 'Secondary High School'}
+                        {isHindi ? 'केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE)' : 'Central Board of Secondary Education (CBSE)'}
                       </p>
                     </div>
                     <span className="text-[10px] font-mono font-medium text-[var(--color-text-tertiary)] shrink-0 bg-[var(--color-bg)]/80 px-1.5 py-0.5 rounded border border-[var(--color-border)]/50">
-                      2019 – 2020
+                      2020
                     </span>
                   </div>
                   <div className="mt-2 pt-2 border-t border-[var(--color-border)]/40 flex items-center justify-between">
                     <span className="text-[11px] text-[var(--color-text-secondary)] font-medium">{isHindi ? 'बोर्ड स्कोर' : 'Board Score'}</span>
                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25">
-                      76 %
+                      76.00 %
                     </span>
                   </div>
                 </div>
@@ -887,13 +887,13 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
 
                     <Magnetic strength={0.35} innerParallax>
                       <a
-                        href="/Aniket_Resume.pdf"
-                        download="Aniket_Resume.pdf"
+                        href="/Aniket_Meshram_Resume.pdf"
+                        download="Aniket_Meshram_Resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="cv-download-btn group/resume relative inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold shrink-0 md:mt-4 md:self-start cursor-pointer bg-emerald-950/50 hover:bg-emerald-900/70 border border-emerald-500/40 hover:border-emerald-400 text-emerald-300 hover:text-white transition-all duration-300 shadow-[0_0_20px_rgba(16,185,129,0.18)] hover:shadow-[0_0_28px_rgba(16,185,129,0.45)] hover:scale-105 active:scale-95 overflow-hidden select-none"
                         data-cursor="pointer"
-                        title="Download Aniket Resume (PDF)"
+                        title="Download Aniket Meshram Resume (PDF)"
                       >
                         <style>{`
                           @keyframes resumeShimmer {

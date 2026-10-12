@@ -276,7 +276,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP2:
         'My expertise spans Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5, and PostgreSQL. I take pride in engineering zero-downtime, low-latency applications with clean architectural separation.',
       bioP3:
-        'Graduated with honors from KIT’s College of Engineering, Kolhapur, achieving Grade O (Outstanding) distinction across AICTE-supported Google for Developers and EduSkills virtual internships.',
+        "Third-year Computer Science and Business Systems undergraduate (8.5 CGPA) at KIT's College of Engineering, Kolhapur (Autonomous). Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL.",
       statusBadge: 'Ready for Immediate Deployment',
       tabs: {
         skills: 'Technical Skills',
@@ -285,9 +285,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         certifications: 'Honors & Certs',
       },
       education: {
-        degree: "B.Tech in Computer Engineering",
-        college: "Kolhapur Institute of Technology's College of Engineering (KITCoEK)",
-        period: "2022 – 2026",
+        degree: "B.Tech in Computer Science and Business Systems",
+        college: "KIT's College of Engineering, Kolhapur (Autonomous)",
+        period: "2023 – 2027",
         location: "Kolhapur, Maharashtra, India",
       },
       experienceHeading: 'Professional Experience & Virtual Internships',
@@ -595,7 +595,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP2:
         'मेरी तकनीकी विशेषज्ञता Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5 और PostgreSQL पर आधारित है। मैं स्वच्छ कोड संरचना और शून्य-डाउनटाइम समाधान तैयार करने में विश्वास रखता हूँ।',
       bioP3:
-        'कोल्हापुर इंस्टीट्यूट ऑफ टेक्नोलॉजी (KITCoEK) से इंजीनियरिंग में स्नातक। Google for Developers और AICTE द्वारा समर्थित इंटर्नशिप्स में उत्कृष्ट (Grade O) डिस्टिंक्शन प्राप्त।',
+        'के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त) में कंप्यूटर साइंस एंड बिजनेस सिस्टम्स के तृतीय वर्ष के छात्र (8.5 CGPA)। Java, Spring Boot, React और PostgreSQL के साथ फुल-स्टैक प्रोजेक्ट्स का निर्माण।',
       statusBadge: 'तत्काल उपलब्ध / रेडी फॉर डिप्लॉयमेंट',
       tabs: {
         skills: 'तकनीकी दक्षता',
@@ -604,10 +604,10 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         certifications: 'प्रमाणपत्र एवं सम्मान',
       },
       education: {
-        degree: 'बी.टेक — कंप्यूटर इंजीनियरिंग',
-        college: "कोल्हापुर इंस्टीट्यूट ऑफ टेक्नोलॉजी'स कॉलेज ऑफ इंजीनियरिंग (KITCoEK)",
-        period: '2022 – 2026',
-        location: 'अमरावती / कोल्हापुर, महाराष्ट्र',
+        degree: 'बी.टेक — कंप्यूटर साइंस एंड बिजनेस सिस्टम्स',
+        college: "के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त)",
+        period: '2023 – 2027',
+        location: 'कोल्हापुर, महाराष्ट्र',
       },
       experienceHeading: 'व्यावसायिक अनुभव एवं वर्चुअल इंटर्नशिप्स',
       skillsHeading: 'मूल तकनीकी क्षमताएं एवं स्टैक',
