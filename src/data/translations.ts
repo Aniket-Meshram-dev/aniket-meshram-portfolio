@@ -276,7 +276,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP2:
         'My expertise spans Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5, and PostgreSQL. I take pride in engineering zero-downtime, low-latency applications with clean architectural separation.',
       bioP3:
-        "Third-year Computer Science and Business Systems undergraduate (8.5 CGPA) at KIT's College of Engineering, Kolhapur (Autonomous). Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL.",
+        "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) at KIT's College of Engineering, Kolhapur (Autonomous). Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL.",
       statusBadge: 'Ready for Immediate Deployment',
       tabs: {
         skills: 'Technical Skills',
@@ -595,7 +595,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP2:
         'मेरी तकनीकी विशेषज्ञता Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5 और PostgreSQL पर आधारित है। मैं स्वच्छ कोड संरचना और शून्य-डाउनटाइम समाधान तैयार करने में विश्वास रखता हूँ।',
       bioP3:
-        'के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त) में कंप्यूटर साइंस एंड बिजनेस सिस्टम्स के तृतीय वर्ष के छात्र (8.5 CGPA)। Java, Spring Boot, React और PostgreSQL के साथ फुल-स्टैक प्रोजेक्ट्स का निर्माण।',
+        'के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त) में कंप्यूटर साइंस एंड बिजनेस सिस्टम्स के अंतिम वर्ष के छात्र (8.5 CGPA)। Java, Spring Boot, React और PostgreSQL के साथ फुल-स्टैक प्रोजेक्ट्स का निर्माण।',
       statusBadge: 'तत्काल उपलब्ध / रेडी फॉर डिप्लॉयमेंट',
       tabs: {
         skills: 'तकनीकी दक्षता',

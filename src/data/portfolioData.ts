@@ -83,7 +83,7 @@ export const PORTFOLIO_DATA = {
     location: "Amravati, Maharashtra, India",
     phone: "+91 7028143749",
     education: "B.Tech in Computer Science and Business Systems — KIT's College of Engineering, Kolhapur (Autonomous)",
-    bio: "Third-year Computer Science and Business Systems undergraduate (8.5 CGPA) with foundational knowledge of Object-Oriented Programming, Data Structures & Algorithms, and Core Java. Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL to apply academic learning in working projects. Eager to learn, adapt, and contribute to software projects as an engineering intern.",
+    bio: "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) with foundational knowledge of Object-Oriented Programming, Data Structures & Algorithms, and Core Java. Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL to apply academic learning in working projects. Eager to learn, adapt, and contribute to software projects as an engineering intern.",
     email: "aniketmeshram445@gmail.com",
     resume: "/Aniket_Meshram_Resume.pdf",
     socials: {
