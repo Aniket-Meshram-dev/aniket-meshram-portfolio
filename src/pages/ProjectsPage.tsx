@@ -41,7 +41,7 @@ const GalleryProjectCard: React.FC<GalleryProjectCardProps> = ({
   const slides = useMemo(() => {
     return project.screenshots && project.screenshots.length > 0
       ? project.screenshots
-      : [project.image || '/avatar-transparent.png'];
+      : [project.image || '/og-card.jpg'];
   }, [project.screenshots, project.image]);
 
   const displayUrl = useMemo(() => {

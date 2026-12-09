@@ -54,11 +54,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 <div className="absolute inset-0 rounded-full bg-gradient-to-b from-zinc-800 via-zinc-900 to-zinc-950 p-[1.5px] shadow-[0_0_12px_rgba(244,63,94,0.35)]">
                   <div className="w-full h-full rounded-full bg-zinc-950 border border-white/10" />
                 </div>
-                <div className="absolute inset-x-0 -top-2 bottom-0 flex items-end justify-center pointer-events-none">
+                <div className="absolute inset-[2px] rounded-full overflow-hidden pointer-events-none">
                   <img
-                    src="/avatar-transparent.png"
-                    alt="3D Developer Avatar Illustration"
-                    className="w-[122%] h-[122%] max-w-none object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.7)] group-hover:scale-110 transition-transform duration-300 ease-out"
+                    src="/aniket-meshram.jpg"
+                    alt="Aniket Meshram — Software Engineer"
+                    className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-300 ease-out"
                   />
                 </div>
               </div>

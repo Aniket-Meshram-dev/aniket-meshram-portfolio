@@ -313,11 +313,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           onClick={() => handleNav(navItems[0])}
           className="cursor-pointer text-sm font-bold tracking-tight text-white flex items-center gap-2 select-none active:scale-95 transition-transform"
         >
-          <div className="relative w-7 h-7 rounded-full bg-white/[0.05] border border-white/15 p-0.5 shrink-0 flex items-center justify-center shadow-[0_0_8px_rgba(244,63,94,0.3)]">
+          <div className="relative w-7 h-7 rounded-full bg-white/[0.05] border border-white/20 shrink-0 flex items-center justify-center shadow-[0_0_8px_rgba(244,63,94,0.3)]">
             <img
-              src="/avatar-transparent.png"
-              alt="3D Developer Avatar Illustration"
-              className="w-full h-full object-contain"
+              src="/aniket-meshram.jpg"
+              alt="Aniket Meshram — Software Engineer"
+              className="w-full h-full rounded-full object-cover object-top"
             />
             <span className="absolute bottom-0 right-0 h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_4px_#34d399]" />
           </div>

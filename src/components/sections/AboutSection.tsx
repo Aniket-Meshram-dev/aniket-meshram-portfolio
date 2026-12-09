@@ -597,24 +597,24 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                         <div className="w-full h-full rounded-full bg-white/[0.03] border border-white/10" />
                       </div>
 
-                      {/* 3D Pop-out Bitmoji Character */}
+                      {/* Circular Real Portrait */}
                       <motion.div
                         animate={
                           isAvatarBouncing
                             ? {
-                                scale: [1, 0.86, 1.24, 0.94, 1.06, 1],
-                                rotate: [0, -10, 10, -5, 2, 0],
-                                y: [0, 4, -8, 2, 0],
+                                scale: [1, 0.9, 1.12, 0.96, 1.04, 1],
+                                rotate: [0, -6, 6, -3, 1, 0],
+                                y: [0, 3, -5, 1, 0],
                               }
                             : {}
                         }
                         transition={{ duration: 0.65, ease: 'easeOut' }}
-                        className="absolute inset-x-0 -top-4 bottom-0 flex items-end justify-center pointer-events-none"
+                        className="absolute inset-[3px] rounded-full overflow-hidden border border-white/15 pointer-events-none"
                       >
                         <img
-                          src="/avatar-transparent.png"
-                          alt="3D Developer Avatar Illustration"
-                          className="w-[128%] h-[128%] max-w-none object-contain drop-shadow-[0_12px_22px_rgba(0,0,0,0.85)] group-hover/avatar:scale-112 group-hover/avatar:-translate-y-1.5 transition-transform duration-300 ease-out"
+                          src="/aniket-meshram.jpg"
+                          alt="Aniket Meshram — Software Engineer & Full-Stack Developer"
+                          className="w-full h-full object-cover object-top group-hover/avatar:scale-105 transition-transform duration-300 ease-out"
                           loading="eager"
                         />
                       </motion.div>
