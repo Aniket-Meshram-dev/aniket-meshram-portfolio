@@ -147,7 +147,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.github}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 flex items-center justify-center transition-all hover:scale-110 hover:border-primary/40 group"
                 aria-label="GitHub"
                 title="GitHub"
@@ -164,7 +164,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-[#0077b5]/20 border border-white/10 flex items-center justify-center transition-all hover:scale-110 hover:border-[#0077b5]/50 group"
                 aria-label="LinkedIn"
                 title="LinkedIn"
@@ -181,7 +181,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.instagram}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-pink-500/20 border border-white/10 flex items-center justify-center transition-all hover:scale-110 hover:border-pink-500/50 group"
                 aria-label="Instagram"
                 title="Instagram"
@@ -198,7 +198,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.reddit}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-[#FF4500]/20 border border-white/10 flex items-center justify-center transition-all hover:scale-110 hover:border-[#FF4500]/50 group"
                 aria-label="Reddit"
                 title="Reddit"
@@ -215,7 +215,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.leetcode}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-[#FFA116]/20 border border-white/10 flex items-center justify-center transition-all hover:scale-110 hover:border-[#FFA116]/50 group"
                 aria-label="LeetCode"
                 title="LeetCode"

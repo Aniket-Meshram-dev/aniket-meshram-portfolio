@@ -346,7 +346,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-zinc-300 hover:text-[#0077b5] border border-white/10 text-xs font-mono transition-all hover:scale-105"
               >
                 <span>LinkedIn</span>
@@ -355,7 +355,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.github}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-zinc-300 hover:text-white border border-white/10 text-xs font-mono transition-all hover:scale-105"
               >
                 <GithubIcon className="w-3.5 h-3.5" />
@@ -365,7 +365,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.leetcode}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-zinc-300 hover:text-[#FFA116] border border-white/10 text-xs font-mono transition-all hover:scale-105"
               >
                 <span>LeetCode</span>
@@ -374,7 +374,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
               <a
                 href={PORTFOLIO_DATA.personal.socials.instagram}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-zinc-300 hover:text-pink-400 border border-white/10 text-xs font-mono transition-all hover:scale-105"
               >
                 <span>Instagram</span>
