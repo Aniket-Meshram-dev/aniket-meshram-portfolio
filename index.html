@@ -20,9 +20,11 @@
     <link rel="canonical" href="https://aniket-meshram.pages.dev/" />
 
     <!-- Favicon & PWA App Icons -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/avatar-transparent.png" />
-    <link rel="apple-touch-icon" href="/avatar-transparent.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Open Graph / Facebook -->
@@ -34,11 +36,11 @@
     <meta property="og:url" content="https://aniket-meshram.pages.dev/" />
     <meta property="og:title" content="Aniket Meshram | Software Engineer &amp; Full-Stack Developer" />
     <meta property="og:description" content="Official portfolio of Aniket Meshram, a Software Engineer &amp; Full-Stack Developer specializing in high-performance web systems, Next.js, and Spring Boot." />
-    <meta property="og:image" content="https://aniket-meshram.pages.dev/avatar-transparent.png" />
-    <meta property="og:image:secure_url" content="https://aniket-meshram.pages.dev/avatar-transparent.png" />
-    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image" content="https://aniket-meshram.pages.dev/aniket-meshram.jpg" />
+    <meta property="og:image:secure_url" content="https://aniket-meshram.pages.dev/aniket-meshram.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="1200" />
     <meta property="og:image:alt" content="Aniket Meshram - Software Engineer &amp; Full-Stack Developer" />
 
     <!-- Twitter Cards -->
@@ -48,7 +50,7 @@
     <meta name="twitter:url" content="https://aniket-meshram.pages.dev/" />
     <meta name="twitter:title" content="Aniket Meshram | Software Engineer &amp; Full-Stack Developer" />
     <meta name="twitter:description" content="Official portfolio of Aniket Meshram, a Software Engineer &amp; Full-Stack Developer specializing in high-performance web systems, Next.js, and Spring Boot." />
-    <meta name="twitter:image" content="https://aniket-meshram.pages.dev/avatar-transparent.png" />
+    <meta name="twitter:image" content="https://aniket-meshram.pages.dev/aniket-meshram.jpg" />
     <meta name="twitter:image:alt" content="Aniket Meshram - Software Engineer &amp; Full-Stack Developer" />
 
     <!-- Fonts DNS Preconnect -->
@@ -77,11 +79,22 @@
           "inLanguage": "en-US"
         },
         {
+          "@type": "ImageObject",
+          "@id": "https://aniket-meshram.pages.dev/#primaryimage",
+          "url": "https://aniket-meshram.pages.dev/aniket-meshram.jpg",
+          "contentUrl": "https://aniket-meshram.pages.dev/aniket-meshram.jpg",
+          "width": 1200,
+          "height": 1200,
+          "caption": "Aniket Meshram — Software Engineer & Full-Stack Developer"
+        },
+        {
           "@type": "Person",
           "@id": "https://aniket-meshram.pages.dev/#person",
           "name": "Aniket Meshram",
           "url": "https://aniket-meshram.pages.dev/",
-          "image": "https://aniket-meshram.pages.dev/avatar-transparent.png",
+          "image": {
+            "@id": "https://aniket-meshram.pages.dev/#primaryimage"
+          },
           "jobTitle": "Software Engineer & Full-Stack Developer",
           "email": "mailto:aniketmeshram445@gmail.com",
           "description": "Software Engineer & Full-Stack Developer specializing in high-performance web applications, distributed architectures, Next.js, and Spring Boot.",
@@ -122,6 +135,9 @@
           "@id": "https://aniket-meshram.pages.dev/#profilepage",
           "url": "https://aniket-meshram.pages.dev/",
           "name": "Aniket Meshram | Software Engineer & Full-Stack Developer",
+          "primaryImageOfPage": {
+            "@id": "https://aniket-meshram.pages.dev/#primaryimage"
+          },
           "isPartOf": {
             "@id": "https://aniket-meshram.pages.dev/#website"
           },

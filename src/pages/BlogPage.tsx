@@ -199,8 +199,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
             <div className="flex items-center justify-between gap-4 pt-4">
               <div className="flex items-center gap-3">
                 <img
-                  src="/avatar-transparent.png"
-                  alt={`${PORTFOLIO_DATA.personal.name} — Author Avatar`}
+                  src="/aniket-meshram.jpg"
+                  alt={`${PORTFOLIO_DATA.personal.name} — Author Portrait`}
                   className="w-10 h-10 rounded-full object-cover border border-white/20 bg-primary/20"
                 />
                 <div>
