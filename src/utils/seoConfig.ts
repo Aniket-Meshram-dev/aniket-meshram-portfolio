@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   defaultTitle: 'Aniket Meshram | Software Engineer & Full-Stack Developer',
   defaultDescription:
     'Official portfolio of Aniket Meshram, a Software Engineer & Full-Stack Developer based in Amravati, India. Specialized in high-performance web systems, Next.js, and Spring Boot.',
-  defaultImage: 'https://aniket-meshram.pages.dev/aniket-meshram.jpg',
+  defaultImage: 'https://aniket-meshram.pages.dev/og-card.jpg',
   defaultKeywords:
     'Aniket Meshram, Software Engineer, Full-Stack Developer, Next.js, React 19, Spring Boot, Java, TypeScript, Distributed Systems, Web Development Portfolio, Amravati Maharashtra India',
   socials: {
