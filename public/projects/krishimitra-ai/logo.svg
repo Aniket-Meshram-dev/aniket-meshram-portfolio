@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="km-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="100%" stop-color="#14532D" />
+    </linearGradient>
+    <linearGradient id="km-leaf-l" x1="12" y1="24" x2="30" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+    <linearGradient id="km-leaf-r" x1="52" y1="24" x2="34" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+    <linearGradient id="km-amber" x1="28" y1="9" x2="36" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Brand Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#km-bg)" />
+
+  <!-- Left Leaf -->
+  <path d="M29 45C20 45 13 38 13 24C23 24 30 30 30 40" fill="url(#km-leaf-l)" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" />
+  <path d="M26 53C26 42 22 34 16 28" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Right Leaf -->
+  <path d="M35 45C44 45 51 38 51 24C41 24 34 30 34 40" fill="url(#km-leaf-r)" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" />
+  <path d="M38 53C38 42 42 34 48 28" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Central AI Sprout Circuit -->
+  <path d="M32 36V15" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <path d="M32 28L23 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <path d="M32 28L41 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Nodes -->
+  <circle cx="22.5" cy="18.5" r="4" fill="#FFFFFF" />
+  <circle cx="41.5" cy="18.5" r="4" fill="#FFFFFF" />
+  <circle cx="32" cy="13" r="4.5" fill="url(#km-amber)" />
+</svg>

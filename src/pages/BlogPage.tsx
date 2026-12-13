@@ -22,6 +22,7 @@ const CATEGORIES = [
   'All',
   'System Architecture',
   'AI & LLM Systems',
+  'Applied AI & AgriTech',
   'Fintech & WebSockets',
   'Full-Stack',
 ] as const;

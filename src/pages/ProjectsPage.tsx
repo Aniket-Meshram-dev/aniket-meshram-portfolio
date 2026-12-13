@@ -430,7 +430,7 @@ const CATEGORIES = [
 
 function matchesCategory(project: Project, catId: string): boolean {
   if (catId === 'all') return true;
-  if (catId === 'ai') return project.id === 'nexlearn-ai' || project.id === 'visionary-ai';
+  if (catId === 'ai') return project.id === 'nexlearn-ai' || project.id === 'visionary-ai' || project.id === 'krishimitra-ai';
   if (catId === 'enterprise') return project.id === 'nexpos';
   if (catId === 'fintech') return project.id === 'coinnova';
   return true;
@@ -711,7 +711,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
         >
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.08]">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-            {isHindi ? '4 प्रोडक्शन प्लेटफॉर्म्स' : '4 Production Platforms'}
+            {isHindi ? `${PORTFOLIO_DATA.projects.length} प्रोडक्शन प्लेटफॉर्म्स` : `${PORTFOLIO_DATA.projects.length} Production Platforms`}
           </span>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.08]">
             <span className="w-1.5 h-1.5 rounded-full bg-primary" />

@@ -160,6 +160,33 @@ const PROJECT_STORIES: Record<string, ProjectSimpleStory> = {
       },
     ],
   },
+  'krishimitra-ai': {
+    tagline: 'Production-deployed Precision Agriculture & Tri-Portal AI Advisory Ecosystem covering all 36 districts of Maharashtra.',
+    whyIBuiltThis:
+      'Smallholder and orchard farmers across Maharashtra lose 15–25% of crop yield to late disease identification like Citrus Canker or Downy Mildew, while facing a 1:1,000+ KVK Extension Officer deficit, dangerous LLM dosage hallucinations, and English-only portals. I built KrishiMitra AI to pair a 142-class dual-ONNX leaf disease scanner (gated at >= 90% clinical confidence) with a grounded MPKV/ICAR RAG voice assistant in English, Marathi, and Hindi, RapidOCR soil scoring, live APMC Mandi rates, and a closed-loop consultation workflow connecting Farmers directly with district KVK Extension Officers.',
+    howItWorks: [
+      {
+        step: '1',
+        title: 'Scan Leaf or Ask by Voice',
+        description: 'Upload a leaf photo for 142-class ConvNeXt-Tiny + Orange Specialist ONNX inference, or ask farming questions via Marathi/Hindi/English voice input.',
+      },
+      {
+        step: '2',
+        title: '90% Clinical Safety Gate & Grounded RAG',
+        description: 'Scans below 90% confidence automatically block risky chemical guesses and escalate to experts; RAG answers cite verified MPKV & ICAR-CCRI documents.',
+      },
+      {
+        step: '3',
+        title: 'Soil OCR, 39-Crop ML & Live Weather/Mandi',
+        description: 'Parse Soil Health Cards with RapidOCR (0–100 score), match 39 crops with ICAR Urea/DAP/SOP plans, and inspect live APMC rates and wind-safe spray windows.',
+      },
+      {
+        step: '4',
+        title: 'KVK Officer Prescriptions & District Alerts',
+        description: 'District KVK Extension Officers claim pending farmer tickets, review saved farm soil/acreage context, issue prescriptions, and broadcast targeted alerts.',
+      },
+    ],
+  },
 };
 
 // Helper: Format readable caption from screenshot file path

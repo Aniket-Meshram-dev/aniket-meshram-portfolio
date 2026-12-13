@@ -49,6 +49,14 @@
     <priority>0.85</priority>
   </url>
 
+  <!-- Deep Project Case Study: KrishiMitra AI -->
+  <url>
+    <loc>https://aniket-meshram.pages.dev/projects/krishimitra-ai-precision-agriculture-platform</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
   <!-- Technical Architecture Journal / Blog -->
   <url>
     <loc>https://aniket-meshram.pages.dev/blog</loc>

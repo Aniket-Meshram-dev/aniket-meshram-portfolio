@@ -98,7 +98,7 @@ export const PORTFOLIO_DATA = {
     stats: {
       contributions: "3,523",
       followers: 12,
-      repositories: 4,
+      repositories: 5,
       stars: 28,
     }
   },
@@ -322,6 +322,65 @@ export const PORTFOLIO_DATA = {
         live: "https://coinnova-trading.pages.dev/",
         github: "https://github.com/Aniket-Meshram-dev/CoinNova-Trading-Platform"
       }
+    },
+    {
+      id: "krishimitra-ai",
+      num: "05",
+      slug: "krishimitra-ai-precision-agriculture-platform",
+      title: "KrishiMitra AI",
+      category: "Precision Agriculture & Tri-Portal AI Ecosystem",
+      date: "2026",
+      description: "Production-deployed Maharashtra precision agriculture platform featuring a 142-class dual-ONNX leaf disease scanner (90% clinical safety gate), 39-crop Random Forest recommender, RapidOCR soil card scorer, grounded MPKV/ICAR RAG voice assistant, and live APMC Mandi telemetry.",
+      longDescription: "KrishiMitra AI (कृषी मित्र AI) is a production-deployed, multi-role Precision Agriculture & Farmer Advisory Ecosystem engineered for Maharashtra's 36 districts. Built with Next.js 16 (Cloudflare Pages) and a lean containerized FastAPI + ONNX Runtime Docker API (153.6 MB boot RAM on Render), it unifies a 142-class ConvNeXt-Tiny ONNX disease scanner paired with a lazy 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate, a 39-crop Random Forest agro-climatic recommender with ICAR STCR fertilizer plans, RapidOCR Soil Health Card lab scoring (0–100 index), a grounded MPKV/ICAR RAG chatbot with trilingual (English / Marathi / Hindi) voice I/O, live MET Norway/OpenWeather spray windows, data.gov.in APMC Mandi spreads, and real-time consultation workflows across Farmers, KVK Extension Officers, and Platform Administrators.",
+      color: "#16A34A",
+      bgGradient: "linear-gradient(145deg, #166534, #052E16)",
+      logo: "/projects/krishimitra-ai/logo.svg",
+      image: "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
+      video: "/projects/krishimitra-ai/videos/krishimitra-walkthrough.mp4",
+      screenshots: [
+        "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
+        "/projects/krishimitra-ai/screenshots/02-farmer-dashboard.png",
+        "/projects/krishimitra-ai/screenshots/03-disease-scanner.png",
+        "/projects/krishimitra-ai/screenshots/04-crop-advisory.png",
+        "/projects/krishimitra-ai/screenshots/05-officer-desk.png",
+        "/projects/krishimitra-ai/screenshots/06-grounded-ai-chatbot.png",
+        "/projects/krishimitra-ai/screenshots/07-soil-health-ocr.png",
+        "/projects/krishimitra-ai/screenshots/08-mandi-prices.png",
+        "/projects/krishimitra-ai/screenshots/09-weather-spray-advisory.png",
+        "/projects/krishimitra-ai/screenshots/10-expert-consultation.png",
+        "/projects/krishimitra-ai/screenshots/11-government-schemes.png",
+        "/projects/krishimitra-ai/screenshots/12-farm-queries-history.png",
+        "/projects/krishimitra-ai/screenshots/13-beginner-audio-guide.png",
+        "/projects/krishimitra-ai/screenshots/14-officer-consultations.png",
+        "/projects/krishimitra-ai/screenshots/15-district-surveillance.png",
+        "/projects/krishimitra-ai/screenshots/16-admin-dashboard.png",
+        "/projects/krishimitra-ai/screenshots/17-admin-farmers-directory.png",
+        "/projects/krishimitra-ai/screenshots/18-admin-reports-analytics.png",
+        "/projects/krishimitra-ai/screenshots/19-auth-login-portal.png"
+      ],
+      tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Python 3.11", "FastAPI", "ONNX Runtime", "Scikit-Learn", "RapidOCR", "Google Gemini", "SQLAlchemy ORM", "Neon PostgreSQL", "Cloudinary", "Recharts", "Cloudflare Pages", "Docker"],
+      featured: true,
+      metrics: [
+        { label: "Disease Vision Scope", value: "142 Classes" },
+        { label: "Clinical Safety Gate", value: ">= 90% Conf" },
+        { label: "Maharashtra Coverage", value: "36 Districts" },
+        { label: "ONNX Boot Footprint", value: "153.6 MB RAM" }
+      ],
+      features: [
+        "Dual-ONNX Leaf Disease Scanner combining timm_convnext_tiny (142 pathology classes) with a lazy-loaded 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate.",
+        "Grounded MPKV / ICAR RAG Assistant retrieving verified regional research documents (ICAR-CCRI Nagpur, MPKV Rahuri, NRCG Pune) with Web Speech STT and pinned hi-IN TTS audio playback.",
+        "39-Crop Random Forest & ICAR STCR Advisory matching soil NPK, pH, rainfall, and NARP agro-zones to district APMC rates and Urea/DAP/SOP fertilizer bag plans.",
+        "Soil Health Card OCR & 100-Point Lab Scorer powered by RapidOCR with zero-fabrication safeguards and targeted biofertilizer, lime, or gypsum amendment plans.",
+        "Hyper-Local Weather & Spray Guard delivering GPS auto-detection, 24h temperature/rain curves, wind-speed spray suitability, and 7-day forecasts across 36 districts.",
+        "Live APMC Mandi Intelligence syncing Agmarknet data.gov.in arrivals with Min/Modal/Max Recharts spreads, saved-crop highlights, and CSV exports.",
+        "Tri-Role Consultation Loop connecting Farmers, accredited KVK Extension Officers (district ticket claiming & treatment prescriptions), and Platform Administrators.",
+        "Government Schemes Matcher & Beginner Audio Guide filtering MahaDBT/PM-KISAN/Namo Shetkari eligibility alongside one-tap spoken instructions for first-time smartphone users."
+      ],
+      platforms: ["Cloudflare Pages (Next.js Static Edge)", "Render Docker (FastAPI + ONNX)", "Mobile PWA (EN / MR / HI)"],
+      links: {
+        live: "https://krishimitra-ai-dw9.pages.dev/",
+        github: "https://github.com/Aniket-Meshram-dev/KrishiMitra-AI"
+      }
     }
   ] as Project[],
 
@@ -515,6 +574,15 @@ export const PORTFOLIO_DATA = {
       category: "Full-Stack AI",
       publishDate: "2025 – 2026",
       readTime: "8 min read"
+    },
+    {
+      id: "art-5",
+      slug: "dual-onnx-vision-and-grounded-rag-precision-agriculture",
+      title: "Fitting 142-Class ONNX Vision & Grounded ICAR RAG into 153 MB RAM for Maharashtra Farmers",
+      excerpt: "How we compressed ConvNeXt-Tiny and Orange Specialist models from 1.1 GB PyTorch down to a 153.6 MB FastAPI ONNX container with a 90% clinical confidence gate and zero-hallucination MPKV/ICAR RAG.",
+      category: "Applied AI & AgriTech",
+      publishDate: "2026",
+      readTime: "9 min read"
     }
   ] as Article[]
 };

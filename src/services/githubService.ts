@@ -260,16 +260,25 @@ function getFallbackData(username: string): CompleteGitHubData {
       avatar_url: 'https://avatars.githubusercontent.com/u/132838298?v=4',
       html_url: `https://github.com/${username}`,
       bio: 'Software Engineer & Full-Stack Developer',
-      public_repos: 5,
+      public_repos: 6,
       followers: 1,
       following: 0,
     },
     stats: {
       followers: 1,
-      repositories: 5,
+      repositories: 6,
       totalStars: 1,
     },
     liveCommits: [
+      {
+        id: 'commit-0',
+        repo: 'KrishiMitra-AI',
+        branch: 'main',
+        hash: 'a91f4c2',
+        message: 'feat(ml): 142-class ONNX vision scanner with 90% clinical gate & RAG',
+        time: '1d ago',
+        url: `https://github.com/${username}/KrishiMitra-AI`,
+      },
       {
         id: 'commit-1',
         repo: 'NexLearn-AI',
