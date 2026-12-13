@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import createGlobe from 'cobe';
+import { PORTFOLIO_DATA } from '@/data/portfolioData';
 import { BentoCard } from '@/components/ui/BentoCard';
 import { Magnetic } from '@/components/ui/Magnetic';
 import { useLanguage } from '@/context/LanguageContext';
@@ -1017,7 +1018,7 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                             <circle cx="110" cy="60" r="2" fill="#d4547e" opacity="0.6" />
                           </svg>
                           <p className="impact-stat-number relative text-2xl md:text-3xl font-bold text-[#d4547e]">
-                            <CinematicCounter value={4} isInView={isStatsInView} />
+                            <CinematicCounter value={PORTFOLIO_DATA.projects.length} isInView={isStatsInView} />
                           </p>
                         </div>
                         <div className="flex items-center justify-center gap-1.5">
@@ -1075,7 +1076,7 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                             <circle cx="110" cy="60" r="2" fill="#63b3ed" opacity="0.6" />
                           </svg>
                           <p className="impact-stat-number relative text-2xl md:text-3xl font-bold text-[#63b3ed]">
-                            <CinematicCounter value={3} isInView={isStatsInView} />
+                            <CinematicCounter value={PORTFOLIO_DATA.experiences.length} isInView={isStatsInView} />
                           </p>
                         </div>
                         <div className="flex items-center justify-center gap-1.5">
@@ -1131,7 +1132,7 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
                             <circle cx="110" cy="60" r="2" fill="#22c55e" opacity="0.6" />
                           </svg>
                           <p className="impact-stat-number relative text-2xl md:text-3xl font-bold text-[#22c55e]">
-                            <CinematicCounter value={8} isInView={isStatsInView} />
+                            <CinematicCounter value={PORTFOLIO_DATA.achievements.length} isInView={isStatsInView} />
                           </p>
                         </div>
                         <div className="flex items-center justify-center gap-1.5">

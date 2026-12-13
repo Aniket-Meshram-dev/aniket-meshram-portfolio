@@ -7690,123 +7690,114 @@ export const YEAR_DATASETS: Record<string, YearActivityData> = {
 
 export const COMMIT_PULSE_ITEMS: CommitPulseItem[] = [
   {
-    "id": "commit-1",
-    "repo": "NexLearn-AI",
+    "id": "commit-0",
+    "repo": "KrishiMitra-AI",
     "branch": "main",
-    "hash": "e8f492a",
-    "message": "fix(engine): optimize websocket frame serialization & buffer pooling",
-    "time": "2 hours ago",
-    "url": "https://github.com/aniket-meshram/NexLearn-AI"
+    "hash": "c349f35",
+    "message": "docs: add comprehensive production README, architecture & showcase",
+    "time": "1 day ago",
+    "url": "https://github.com/Aniket-Meshram-dev/KrishiMitra-AI"
+  },
+  {
+    "id": "commit-1",
+    "repo": "aniket-meshram-portfolio",
+    "branch": "main",
+    "hash": "fcae3a4",
+    "message": "feat(projects): add KrishiMitra AI platform, showcase media & case study",
+    "time": "just now",
+    "url": "https://github.com/Aniket-Meshram-dev/aniket-meshram-portfolio"
   },
   {
     "id": "commit-2",
-    "repo": "POS-SYSTEM",
-    "branch": "master",
-    "hash": "7b10fa4",
-    "message": "feat(sync): offline-first indexedDB sync with conflict-free replicated data",
-    "time": "4 hours ago",
-    "url": "https://github.com/aniket-meshram/POS-SYSTEM"
+    "repo": "NexLearn-AI",
+    "branch": "main",
+    "hash": "e984cf9",
+    "message": "docs: add comprehensive production README and gallery",
+    "time": "1 day ago",
+    "url": "https://github.com/Aniket-Meshram-dev/NexLearn-AI"
   },
   {
     "id": "commit-3",
-    "repo": "CoinNova",
-    "branch": "main",
-    "hash": "3d91cf0",
-    "message": "perf(render): GPU instanced orderbook depth chart with dynamic LOD",
-    "time": "7 hours ago",
-    "url": "https://github.com/aniket-meshram/CoinNova"
+    "repo": "POS-SYSTEM",
+    "branch": "master",
+    "hash": "7b10fa4",
+    "message": "feat(pos): sub-200ms barcode checkout & atomic branch inventory sync",
+    "time": "1 day ago",
+    "url": "https://github.com/Aniket-Meshram-dev/POS-SYSTEM"
   },
   {
     "id": "commit-4",
-    "repo": "Visionary-AI",
+    "repo": "CoinNova-Trading-Platform",
     "branch": "main",
-    "hash": "a4c5821",
-    "message": "feat(vision): WebGPU hardware-accelerated token streaming & inference",
-    "time": "12 hours ago",
-    "url": "https://github.com/aniket-meshram/Visionary-AI"
+    "hash": "3d91cf0",
+    "message": "feat(trading): Limit/Stop-Loss matching engine & AI Trading DNA",
+    "time": "1 day ago",
+    "url": "https://github.com/Aniket-Meshram-dev/CoinNova-Trading-Platform"
   },
   {
     "id": "commit-5",
-    "repo": "PORTFOLIO",
+    "repo": "Visionary-AI",
     "branch": "main",
-    "hash": "9d21e05",
-    "message": "feat(heatmap): interactive cell inspector with neon wave ignite animation",
+    "hash": "a4c5821",
+    "message": "feat(ai): SSE streaming writer, 4K studio & Gemini ATS resume OCR",
     "time": "1 day ago",
-    "url": "https://github.com/aniket-meshram"
+    "url": "https://github.com/Aniket-Meshram-dev/Visionary-AI"
   }
 ];
 
 export const TERMINAL_GIT_LOG: TerminalGitLogItem[] = [
   {
-    "hash": "e8f492a",
+    "hash": "c349f35",
     "decorations": "HEAD -> main, origin/main",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "2 hours ago",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
+    "date": "1 day ago",
     "graphPrefix": "* ",
-    "message": "fix(engine): optimize websocket frame serialization & buffer pooling",
+    "message": "docs: add comprehensive production README, architecture & showcase",
+    "repo": "KrishiMitra-AI"
+  },
+  {
+    "hash": "fcae3a4",
+    "decorations": "origin/main",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
+    "date": "just now",
+    "graphPrefix": "* ",
+    "message": "feat(projects): add KrishiMitra AI platform, showcase media & case study",
+    "repo": "aniket-meshram-portfolio"
+  },
+  {
+    "hash": "e984cf9",
+    "decorations": "",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
+    "date": "1 day ago",
+    "graphPrefix": "* |",
+    "message": "docs: add comprehensive production README and gallery",
     "repo": "NexLearn-AI"
   },
   {
     "hash": "7b10fa4",
     "decorations": "origin/master",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "4 hours ago",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
+    "date": "1 day ago",
     "graphPrefix": "* |",
-    "message": "feat(sync): offline-first indexedDB sync with conflict-free replicated data",
+    "message": "feat(pos): sub-200ms barcode checkout & atomic branch inventory sync",
     "repo": "POS-SYSTEM"
   },
   {
     "hash": "3d91cf0",
-    "decorations": "feature/orderbook-v2",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "7 hours ago",
-    "graphPrefix": "* |",
-    "message": "perf(render): GPU instanced orderbook depth chart with dynamic LOD",
-    "repo": "CoinNova"
+    "decorations": "",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
+    "date": "1 day ago",
+    "graphPrefix": "| *",
+    "message": "feat(trading): Limit/Stop-Loss matching engine & AI Trading DNA",
+    "repo": "CoinNova-Trading-Platform"
   },
   {
     "hash": "a4c5821",
     "decorations": "",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "12 hours ago",
-    "graphPrefix": "| *",
-    "message": "feat(vision): WebGPU hardware-accelerated token streaming & inference",
-    "repo": "Visionary-AI"
-  },
-  {
-    "hash": "9d21e05",
-    "decorations": "tag: v2.4.0",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
+    "author": "Aniket Meshram <aniketmeshram445@gmail.com>",
     "date": "1 day ago",
     "graphPrefix": "|/ ",
-    "message": "feat(heatmap): interactive cell inspector with neon wave ignite animation",
-    "repo": "PORTFOLIO"
-  },
-  {
-    "hash": "4f88b12",
-    "decorations": "",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "2 days ago",
-    "graphPrefix": "* ",
-    "message": "feat(cert): 3D holographic tilt certificate previewer with frosted specular glint",
-    "repo": "PORTFOLIO"
-  },
-  {
-    "hash": "1c09da3",
-    "decorations": "",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "3 days ago",
-    "graphPrefix": "* ",
-    "message": "refactor(auth): WebAuthn passkey challenge verification and jwt rotation",
-    "repo": "NexLearn-AI"
-  },
-  {
-    "hash": "8a552e1",
-    "decorations": "",
-    "author": "Aniket Meshram <aniketmeshram@dev>",
-    "date": "4 days ago",
-    "graphPrefix": "* ",
-    "message": "perf(threejs): implement instanced draw calls & LOD dynamic geometry",
-    "repo": "PORTFOLIO"
+    "message": "feat(ai): SSE streaming writer, 4K studio & Gemini ATS resume OCR",
+    "repo": "Visionary-AI"
   }
 ];

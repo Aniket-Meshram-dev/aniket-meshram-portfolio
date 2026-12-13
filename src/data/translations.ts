@@ -257,7 +257,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       contactMe: 'Get in Touch',
       exploreArchive: 'Explore Archive',
       stats: {
-        contributions: '3,500+',
+        contributions: '240+',
         contributionsLabel: 'GitHub Contributions',
         consistency: '100%',
         consistencyLabel: 'Commit Consistency',
@@ -274,9 +274,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP1:
         "I'm a Software Engineer & Full-Stack Developer with a deep focus on building resilient, sub-second web platforms, enterprise distributed architectures, and autonomous AI systems.",
       bioP2:
-        'My expertise spans Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5, and PostgreSQL. I take pride in engineering zero-downtime, low-latency applications with clean architectural separation.',
+        'My expertise spans Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5, Python, FastAPI, ONNX Runtime, and PostgreSQL. I take pride in engineering zero-downtime, low-latency applications with clean architectural separation.',
       bioP3:
-        "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) at KIT's College of Engineering, Kolhapur (Autonomous). Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL.",
+        "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) at KIT's College of Engineering, Kolhapur (Autonomous). Built full-stack and applied AI applications using Java, Spring Boot, React, Next.js, Python, FastAPI, and PostgreSQL.",
       statusBadge: 'Ready for Immediate Deployment',
       tabs: {
         skills: 'Technical Skills',
@@ -424,7 +424,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       heading: 'Architected for Scale,',
       headingAccent: 'Engineered with Precision.',
       subtitle:
-        'A curated collection of production platforms, autonomous AI cascades, high-throughput POS architectures, and institutional trading terminals.',
+        'A curated collection of production platforms: precision agriculture ONNX vision, autonomous AI cascades, sub-200ms POS architectures, and institutional trading terminals.',
       categories: {
         all: 'All Platforms',
         ai: 'Autonomous AI',
@@ -528,7 +528,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         'Official portfolio of Aniket Meshram, Software Engineer & Full-Stack Developer specializing in high-performance web systems, Next.js 16, and Spring Boot.',
       projectsTitle: 'Production Projects Archive | Aniket Meshram',
       projectsDesc:
-        'Explore scalable production platforms, autonomous AI cascades, sub-200ms POS engines, and crypto trading terminals engineered by Aniket Meshram.',
+        'Explore scalable production platforms: KrishiMitra AI precision agriculture, NexLearn AI, sub-200ms NexPOS, CoinNova trading terminal, and Visionary.ai.',
       blogTitle: 'Architecture Journal & Articles | Aniket Meshram',
       blogDesc:
         'Technical deep-dives on architecting sub-200ms POS systems, atomic multi-branch inventory, STOMP WebSockets, and distributed application design.',
@@ -576,7 +576,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       contactMe: 'सीधा संपर्क करें',
       exploreArchive: 'संग्रह देखें',
       stats: {
-        contributions: '3,500+',
+        contributions: '240+',
         contributionsLabel: 'गिटहब योगदान',
         consistency: '100%',
         consistencyLabel: 'कमिट निरंतरता',
@@ -593,9 +593,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       bioP1:
         'मैं एक सॉफ़्टवेयर इंजीनियर एवं फुल-स्टैक डेवलपर हूँ, जिसका मुख्य ध्यान अत्यधिक तीव्र, सब-सेकंड वेब प्लेटफॉर्म्स, एंटरप्राइज डिस्ट्रीब्यूटेड आर्किटेक्चर और स्वायत्त AI सिस्टम्स के निर्माण पर है।',
       bioP2:
-        'मेरी तकनीकी विशेषज्ञता Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5 और PostgreSQL पर आधारित है। मैं स्वच्छ कोड संरचना और शून्य-डाउनटाइम समाधान तैयार करने में विश्वास रखता हूँ।',
+        'मेरी तकनीकी विशेषज्ञता Next.js 16, React 19, TypeScript, Java 17, Spring Boot 3.5, Python, FastAPI, ONNX Runtime और PostgreSQL पर आधारित है। मैं स्वच्छ कोड संरचना और शून्य-डाउनटाइम समाधान तैयार करने में विश्वास रखता हूँ।',
       bioP3:
-        'के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त) में कंप्यूटर साइंस एंड बिजनेस सिस्टम्स के अंतिम वर्ष के छात्र (8.5 CGPA)। Java, Spring Boot, React और PostgreSQL के साथ फुल-स्टैक प्रोजेक्ट्स का निर्माण।',
+        'के.आई.टी. कॉलेज ऑफ इंजीनियरिंग, कोल्हापुर (स्वायत्त) में कंप्यूटर साइंस एंड बिजनेस सिस्टम्स के अंतिम वर्ष के छात्र (8.5 CGPA)। Java, Spring Boot, React, Next.js, Python/FastAPI और PostgreSQL के साथ फुल-स्टैक एवं AI प्रोजेक्ट्स का निर्माण।',
       statusBadge: 'तत्काल उपलब्ध / रेडी फॉर डिप्लॉयमेंट',
       tabs: {
         skills: 'तकनीकी दक्षता',
@@ -743,7 +743,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       heading: 'पैमाने के लिए आर्किटेक्चर,',
       headingAccent: 'सटीकता से इंजीनियरिंग।',
       subtitle:
-        'उत्पादन-तैयार प्लेटफॉर्म्स, स्वायत्त AI कैस्केड, उच्च-थ्रूपुट पीओएस और संस्थागत क्रिप्टो ट्रेडिंग टर्मिनल्स का एक विशेष संग्रह।',
+        'उत्पादन-तैयार प्लेटफॉर्म्स, सटीक कृषि ONNX विज़न, स्वायत्त AI कैस्केड, उच्च-थ्रूपुट पीओएस और संस्थागत क्रिप्टो ट्रेडिंग टर्मिनल्स का एक विशेष संग्रह।',
       categories: {
         all: 'सभी प्लेटफॉर्म्स',
         ai: 'स्वायत्त AI',
@@ -847,7 +847,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         'अनिकेत मेश्राम का आधिकारिक पोर्टफोलियो - उच्च-प्रदर्शन वेब सिस्टम्स, Next.js 16, और Spring Boot में विशेषज्ञ सॉफ़्टवेयर इंजीनियर।',
       projectsTitle: 'परियोजनाएं संग्रह | अनिकेत मेश्राम - सॉफ़्टवेयर इंजीनियर',
       projectsDesc:
-        'अनिकेत मेश्राम द्वारा निर्मित उत्पादन प्लेटफॉर्म्स, स्वायत्त AI सिस्टम्स, सब-200ms POS और क्रिप्टो ट्रेडिंग टर्मिनल्स देखें।',
+        'अनिकेत मेश्राम द्वारा निर्मित उत्पादन प्लेटफॉर्म्स: KrishiMitra AI, NexLearn AI, सब-200ms NexPOS, CoinNova और Visionary.ai देखें।',
       blogTitle: 'सिस्टम आर्किटेक्चर जर्नल | अनिकेत मेश्राम',
       blogDesc:
         'सब-200ms रिटेल पीओएस, एसटीओएमपी वेबसॉकेट्स और आधुनिक डिस्ट्रीब्यूटेड प्रणालियों पर तकनीकी शोध आलेख।',

@@ -20,12 +20,8 @@ import { useLanguage } from '@/context/LanguageContext';
 
 const CATEGORIES = [
   'All',
-  'System Architecture',
-  'AI & LLM Systems',
-  'Applied AI & AgriTech',
-  'Fintech & WebSockets',
-  'Full-Stack',
-] as const;
+  ...Array.from(new Set(BLOG_ARTICLES.map((art) => art.category))),
+];
 
 interface BlogPageProps {
   onNavigate?: (route: string) => void;

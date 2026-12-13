@@ -25,6 +25,79 @@ export interface BlogArticleContent {
 
 export const BLOG_ARTICLES: BlogArticleContent[] = [
   {
+    id: 'art-5',
+    slug: 'dual-onnx-vision-and-grounded-rag-precision-agriculture',
+    title: 'Fitting 142-Class ONNX Vision & Grounded ICAR RAG into 153 MB RAM for Maharashtra Farmers',
+    category: 'Applied AI & AgriTech',
+    publishDate: 'Dec 2026',
+    readTime: '9 min read',
+    views: '1,290',
+    tags: ['FastAPI', 'ONNX Runtime', 'ConvNeXt-Tiny', 'Next.js 16', 'RapidOCR', 'Neon PostgreSQL'],
+    excerpt:
+      'How we compressed ConvNeXt-Tiny and Orange Specialist models from 1.1 GB PyTorch down to a 153.6 MB FastAPI ONNX container with a 90% clinical confidence gate and zero-hallucination MPKV/ICAR RAG.',
+    keyMetrics: [
+      { label: 'Container Boot RAM', value: '153.6 MB' },
+      { label: 'Pathology Classes', value: '142 + 4 Citrus' },
+      { label: 'Safety Gate', value: '>= 90% Conf' },
+      { label: 'Automated Tests', value: '77 Pytest Cases' },
+    ],
+    architectureDiagram: `+-------------------------------------------------------------------------+
+|                    KrishiMitra AI Tri-Portal Engine                     |
+|                                                                         |
+|  [Next.js 16 Edge (Cloudflare)] ---> [FastAPI Gateway (Render Docker)]  |
+|                                              |                          |
+|       +------------------+-------------------+-------------------+      |
+|       v                  v                   v                   v      |
+|  [ONNX Vision]    [39-Crop RF ML]     [Grounded RAG]      [RapidOCR]    |
+|  (142 + Orange)   (ICAR STCR Plan)    (MPKV/ICAR Docs)    (Soil 0-100)  |
+|       |                                                          |      |
+|       +---- (< 90% Confidence? Escalate to KVK Officer Desk) ----+      |
+|                                              |                          |
+|                                              v                          |
+|                    [Neon Serverless PostgreSQL (13 Tables)]             |
++-------------------------------------------------------------------------+`,
+    contentSections: [
+      {
+        heading: '1. The 512 MB RAM Wall for Deep Plant Pathology Vision',
+        body: 'Deploying PyTorch and timm inside a 512 MB Render container caused immediate startup OOM crashes at 1,135.7 MB RAM. By exporting both our 142-class timm_convnext_tiny pathology classifier and 4-class Orange Specialist model to quantized ONNX graphs and lazy-loading the citrus specialist session on demand, we slashed boot memory by 86% down to 153.6 MB.',
+        callout:
+          'Every uncertain prediction below our configurable 90% clinical safety gate suppresses speculative pesticide prescriptions and routes the leaf photo directly to an accredited district KVK Extension Officer.',
+      },
+      {
+        heading: '2. Zero-Fabrication Agronomy & Grounded MPKV/ICAR RAG',
+        body: 'In agriculture, hallucinated chemical dosages or fabricated soil nutrient defaults can destroy an entire orchard harvest. KrishiMitra AI enforces strict grounding across 10 verified institutional documents (ICAR-CCRI Nagpur, MPKV Rahuri, NRCG Pune, CICR Nagpur) and refuses out-of-scope queries while offering one-tap hi-IN voice guidance for grassroots farmers.',
+        codeSnippet: {
+          language: 'python',
+          title: 'predictor.py — Clinical Confidence Gate & Lazy Specialist Routing',
+          code: `def predict_disease(image_bytes: bytes, crop_hint: str | None = None) -> dict:
+    # Run primary 142-class ConvNeXt-Tiny ONNX session
+    label, confidence = run_onnx_session(PRIMARY_SESSION, preprocess(image_bytes))
+
+    # Lazy-load 4-class Orange Specialist when citrus crop is selected
+    if crop_hint and "orange" in crop_hint.lower():
+        specialist_label, specialist_conf = run_orange_specialist(image_bytes)
+        if specialist_conf > confidence:
+            label, confidence = specialist_label, specialist_conf
+
+    # Strict >= 90% clinical confidence safety gate
+    if confidence < settings.DISEASE_CONFIDENCE_THRESHOLD:
+        return {
+            "disease": label,
+            "confidence": confidence,
+            "is_uncertain": True,
+            "action": "ESCALATE_TO_KVK_OFFICER",
+        }
+    return {"disease": label, "confidence": confidence, "is_uncertain": False}`,
+        },
+      },
+    ],
+    takeaways: [
+      'Exporting PyTorch vision models to ONNX Runtime cuts container boot RAM by 86% (1,135.7 MB to 153.6 MB) without sacrificing accuracy.',
+      'A strict >= 90% clinical confidence threshold prevents dangerous automated pesticide guesses on blurry field photos.',
+      'Closed-loop tri-portal workflows (Farmer -> KVK Extension Officer -> Admin) bridge automated AI inference with accountable human agronomy.',
+    ],
+  },
+  {
     id: 'art-1',
     slug: 'sub-200ms-pos-checkout-architecture',
     title: 'Architecting a Sub-200ms Retail POS: Atomic Multi-Branch Inventory & Held Order Queues',
@@ -349,79 +422,6 @@ export async function generateCourseCurriculum(prompt: string, level: string) {
       'Server-Sent Events (SSE) provide a lighter, more reliable protocol than WebSockets for unidirectional text streaming.',
       'Multimodal OCR fallbacks ensure 100% resume parsing success across both native vector PDFs and scanned image resumes.',
       'Dual-currency payment infrastructure (Stripe for USD + Razorpay for INR) expands global accessibility with HMAC webhook security.',
-    ],
-  },
-  {
-    id: 'art-5',
-    slug: 'dual-onnx-vision-and-grounded-rag-precision-agriculture',
-    title: 'Fitting 142-Class ONNX Vision & Grounded ICAR RAG into 153 MB RAM for Maharashtra Farmers',
-    category: 'Applied AI & AgriTech',
-    publishDate: 'Dec 2026',
-    readTime: '9 min read',
-    views: '1,290',
-    tags: ['FastAPI', 'ONNX Runtime', 'ConvNeXt-Tiny', 'Next.js 16', 'RapidOCR', 'Neon PostgreSQL'],
-    excerpt:
-      'How we compressed ConvNeXt-Tiny and Orange Specialist models from 1.1 GB PyTorch down to a 153.6 MB FastAPI ONNX container with a 90% clinical confidence gate and zero-hallucination MPKV/ICAR RAG.',
-    keyMetrics: [
-      { label: 'Container Boot RAM', value: '153.6 MB' },
-      { label: 'Pathology Classes', value: '142 + 4 Citrus' },
-      { label: 'Safety Gate', value: '>= 90% Conf' },
-      { label: 'Automated Tests', value: '77 Pytest Cases' },
-    ],
-    architectureDiagram: `+-------------------------------------------------------------------------+
-|                    KrishiMitra AI Tri-Portal Engine                     |
-|                                                                         |
-|  [Next.js 16 Edge (Cloudflare)] ---> [FastAPI Gateway (Render Docker)]  |
-|                                              |                          |
-|       +------------------+-------------------+-------------------+      |
-|       v                  v                   v                   v      |
-|  [ONNX Vision]    [39-Crop RF ML]     [Grounded RAG]      [RapidOCR]    |
-|  (142 + Orange)   (ICAR STCR Plan)    (MPKV/ICAR Docs)    (Soil 0-100)  |
-|       |                                                          |      |
-|       +---- (< 90% Confidence? Escalate to KVK Officer Desk) ----+      |
-|                                              |                          |
-|                                              v                          |
-|                    [Neon Serverless PostgreSQL (13 Tables)]             |
-+-------------------------------------------------------------------------+`,
-    contentSections: [
-      {
-        heading: '1. The 512 MB RAM Wall for Deep Plant Pathology Vision',
-        body: 'Deploying PyTorch and timm inside a 512 MB Render container caused immediate startup OOM crashes at 1,135.7 MB RAM. By exporting both our 142-class timm_convnext_tiny pathology classifier and 4-class Orange Specialist model to quantized ONNX graphs and lazy-loading the citrus specialist session on demand, we slashed boot memory by 86% down to 153.6 MB.',
-        callout:
-          'Every uncertain prediction below our configurable 90% clinical safety gate suppresses speculative pesticide prescriptions and routes the leaf photo directly to an accredited district KVK Extension Officer.',
-      },
-      {
-        heading: '2. Zero-Fabrication Agronomy & Grounded MPKV/ICAR RAG',
-        body: 'In agriculture, hallucinated chemical dosages or fabricated soil nutrient defaults can destroy an entire orchard harvest. KrishiMitra AI enforces strict grounding across 10 verified institutional documents (ICAR-CCRI Nagpur, MPKV Rahuri, NRCG Pune, CICR Nagpur) and refuses out-of-scope queries while offering one-tap hi-IN voice guidance for grassroots farmers.',
-        codeSnippet: {
-          language: 'python',
-          title: 'predictor.py — Clinical Confidence Gate & Lazy Specialist Routing',
-          code: `def predict_disease(image_bytes: bytes, crop_hint: str | None = None) -> dict:
-    # Run primary 142-class ConvNeXt-Tiny ONNX session
-    label, confidence = run_onnx_session(PRIMARY_SESSION, preprocess(image_bytes))
-
-    # Lazy-load 4-class Orange Specialist when citrus crop is selected
-    if crop_hint and "orange" in crop_hint.lower():
-        specialist_label, specialist_conf = run_orange_specialist(image_bytes)
-        if specialist_conf > confidence:
-            label, confidence = specialist_label, specialist_conf
-
-    # Strict >= 90% clinical confidence safety gate
-    if confidence < settings.DISEASE_CONFIDENCE_THRESHOLD:
-        return {
-            "disease": label,
-            "confidence": confidence,
-            "is_uncertain": True,
-            "action": "ESCALATE_TO_KVK_OFFICER",
-        }
-    return {"disease": label, "confidence": confidence, "is_uncertain": False}`,
-        },
-      },
-    ],
-    takeaways: [
-      'Exporting PyTorch vision models to ONNX Runtime cuts container boot RAM by 86% (1,135.7 MB to 153.6 MB) without sacrificing accuracy.',
-      'A strict >= 90% clinical confidence threshold prevents dangerous automated pesticide guesses on blurry field photos.',
-      'Closed-loop tri-portal workflows (Farmer -> KVK Extension Officer -> Admin) bridge automated AI inference with accountable human agronomy.',
     ],
   },
 ];

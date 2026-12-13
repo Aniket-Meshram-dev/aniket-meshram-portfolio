@@ -8,17 +8,17 @@ const ITEMS_TOP = [
   'Full-Stack Developer',
   'React & Next.js',
   'Java & Spring Boot',
+  'Python & FastAPI',
   'PostgreSQL',
-  'REST APIs',
-  'Tailwind CSS',
+  'Applied AI & ONNX',
 ];
 
 const ITEMS_BOTTOM = [
   'Web Development',
   'Frontend & Backend',
-  'Problem Solving',
+  'System Design',
   'Clean Code',
-  'Database Management',
+  'Database Architecture',
   'Software Engineering',
 ];
 

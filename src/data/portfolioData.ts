@@ -83,7 +83,7 @@ export const PORTFOLIO_DATA = {
     location: "Amravati, Maharashtra, India",
     phone: "+91 7028143749",
     education: "B.Tech in Computer Science and Business Systems — KIT's College of Engineering, Kolhapur (Autonomous)",
-    bio: "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) with foundational knowledge of Object-Oriented Programming, Data Structures & Algorithms, and Core Java. Built full-stack web applications using Java, Spring Boot, React, and PostgreSQL to apply academic learning in working projects. Eager to learn, adapt, and contribute to software projects as an engineering intern.",
+    bio: "Final-year Computer Science and Business Systems undergraduate (8.5 CGPA) with foundational knowledge of Object-Oriented Programming, Data Structures & Algorithms, and Core Java. Built full-stack web and applied AI applications using Java, Spring Boot, React, Next.js, Python, FastAPI, and PostgreSQL to apply academic learning in production projects. Eager to learn, adapt, and contribute to software projects as an engineering intern.",
     email: "aniketmeshram445@gmail.com",
     resume: "/Aniket_Meshram_Resume.pdf",
     socials: {
@@ -96,17 +96,76 @@ export const PORTFOLIO_DATA = {
       phone: "tel:+917028143749",
     },
     stats: {
-      contributions: "3,523",
-      followers: 12,
-      repositories: 5,
-      stars: 28,
+      contributions: "243",
+      followers: 1,
+      repositories: 6,
+      stars: 0,
     }
   },
 
   projects: [
     {
-      id: "nexlearn-ai",
+      id: "krishimitra-ai",
       num: "01",
+      slug: "krishimitra-ai-precision-agriculture-platform",
+      title: "KrishiMitra AI",
+      category: "Precision Agriculture & Tri-Portal AI Ecosystem",
+      date: "2026",
+      description: "Production-deployed Maharashtra precision agriculture platform featuring a 142-class dual-ONNX leaf disease scanner (90% clinical safety gate), 39-crop Random Forest recommender, RapidOCR soil card scorer, grounded MPKV/ICAR RAG voice assistant, and live APMC Mandi telemetry.",
+      longDescription: "KrishiMitra AI (कृषी मित्र AI) is a production-deployed, multi-role Precision Agriculture & Farmer Advisory Ecosystem engineered for Maharashtra's 36 districts. Built with Next.js 16 (Cloudflare Pages) and a lean containerized FastAPI + ONNX Runtime Docker API (153.6 MB boot RAM on Render), it unifies a 142-class ConvNeXt-Tiny ONNX disease scanner paired with a lazy 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate, a 39-crop Random Forest agro-climatic recommender with ICAR STCR fertilizer plans, RapidOCR Soil Health Card lab scoring (0–100 index), a grounded MPKV/ICAR RAG chatbot with trilingual (English / Marathi / Hindi) voice I/O, live MET Norway/OpenWeather spray windows, data.gov.in APMC Mandi spreads, and real-time consultation workflows across Farmers, KVK Extension Officers, and Platform Administrators.",
+      color: "#16A34A",
+      bgGradient: "linear-gradient(145deg, #166534, #052E16)",
+      logo: "/projects/krishimitra-ai/logo.svg",
+      image: "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
+      video: "/projects/krishimitra-ai/videos/krishimitra-walkthrough.mp4",
+      screenshots: [
+        "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
+        "/projects/krishimitra-ai/screenshots/02-farmer-dashboard.png",
+        "/projects/krishimitra-ai/screenshots/03-disease-scanner.png",
+        "/projects/krishimitra-ai/screenshots/04-crop-advisory.png",
+        "/projects/krishimitra-ai/screenshots/05-officer-desk.png",
+        "/projects/krishimitra-ai/screenshots/06-grounded-ai-chatbot.png",
+        "/projects/krishimitra-ai/screenshots/07-soil-health-ocr.png",
+        "/projects/krishimitra-ai/screenshots/08-mandi-prices.png",
+        "/projects/krishimitra-ai/screenshots/09-weather-spray-advisory.png",
+        "/projects/krishimitra-ai/screenshots/10-expert-consultation.png",
+        "/projects/krishimitra-ai/screenshots/11-government-schemes.png",
+        "/projects/krishimitra-ai/screenshots/12-farm-queries-history.png",
+        "/projects/krishimitra-ai/screenshots/13-beginner-audio-guide.png",
+        "/projects/krishimitra-ai/screenshots/14-officer-consultations.png",
+        "/projects/krishimitra-ai/screenshots/15-district-surveillance.png",
+        "/projects/krishimitra-ai/screenshots/16-admin-dashboard.png",
+        "/projects/krishimitra-ai/screenshots/17-admin-farmers-directory.png",
+        "/projects/krishimitra-ai/screenshots/18-admin-reports-analytics.png",
+        "/projects/krishimitra-ai/screenshots/19-auth-login-portal.png"
+      ],
+      tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Python 3.11", "FastAPI", "ONNX Runtime", "Scikit-Learn", "RapidOCR", "Google Gemini", "SQLAlchemy ORM", "Neon PostgreSQL", "Cloudinary", "Recharts", "Cloudflare Pages", "Docker"],
+      featured: true,
+      metrics: [
+        { label: "Disease Vision Scope", value: "142 Classes" },
+        { label: "Clinical Safety Gate", value: ">= 90% Conf" },
+        { label: "Maharashtra Coverage", value: "36 Districts" },
+        { label: "ONNX Boot Footprint", value: "153.6 MB RAM" }
+      ],
+      features: [
+        "Dual-ONNX Leaf Disease Scanner combining timm_convnext_tiny (142 pathology classes) with a lazy-loaded 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate.",
+        "Grounded MPKV / ICAR RAG Assistant retrieving verified regional research documents (ICAR-CCRI Nagpur, MPKV Rahuri, NRCG Pune) with Web Speech STT and pinned hi-IN TTS audio playback.",
+        "39-Crop Random Forest & ICAR STCR Advisory matching soil NPK, pH, rainfall, and NARP agro-zones to district APMC rates and Urea/DAP/SOP fertilizer bag plans.",
+        "Soil Health Card OCR & 100-Point Lab Scorer powered by RapidOCR with zero-fabrication safeguards and targeted biofertilizer, lime, or gypsum amendment plans.",
+        "Hyper-Local Weather & Spray Guard delivering GPS auto-detection, 24h temperature/rain curves, wind-speed spray suitability, and 7-day forecasts across 36 districts.",
+        "Live APMC Mandi Intelligence syncing Agmarknet data.gov.in arrivals with Min/Modal/Max Recharts spreads, saved-crop highlights, and CSV exports.",
+        "Tri-Role Consultation Loop connecting Farmers, accredited KVK Extension Officers (district ticket claiming & treatment prescriptions), and Platform Administrators.",
+        "Government Schemes Matcher & Beginner Audio Guide filtering MahaDBT/PM-KISAN/Namo Shetkari eligibility alongside one-tap spoken instructions for first-time smartphone users."
+      ],
+      platforms: ["Cloudflare Pages (Next.js Static Edge)", "Render Docker (FastAPI + ONNX)", "Mobile PWA (EN / MR / HI)"],
+      links: {
+        live: "https://krishimitra-ai-dw9.pages.dev/",
+        github: "https://github.com/Aniket-Meshram-dev/KrishiMitra-AI"
+      }
+    },
+    {
+      id: "nexlearn-ai",
+      num: "02",
       slug: "nexlearn-ai-autonomous-learning-platform",
       title: "NexLearn AI",
       category: "Autonomous AI Learning Ecosystem",
@@ -162,7 +221,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "nexpos",
-      num: "02",
+      num: "03",
       slug: "nexpos-multi-branch-retail-management",
       title: "NexPOS",
       category: "Enterprise Multi-Tenant Point of Sale",
@@ -208,60 +267,6 @@ export const PORTFOLIO_DATA = {
       links: {
         live: "https://pos-system-97v.pages.dev/",
         github: "https://github.com/Aniket-Meshram-dev/POS-SYSTEM"
-      }
-    },
-    {
-      id: "visionary-ai",
-      num: "03",
-      slug: "visionary-ai-creative-career-platform",
-      title: "Visionary.ai",
-      category: "Full-Stack Multi-Model Generative AI Platform",
-      date: "2025",
-      description: "Enterprise-grade generative AI & career ecosystem unifying real-time SSE article streaming, 4K image synthesis, neural photo cleanup, ATS resume engineering, and dual-currency billing into a single hub.",
-      longDescription: "Visionary.ai is an enterprise-grade, full-stack AI platform unifying high-velocity generative text streaming, 4K visual synthesis, neural photo inpainting, interactive ATS resume engineering, and multi-currency billing into a single cohesive creative and career ecosystem. Powered by Groq LPU inference, Supabase PostgreSQL with Row Level Security, Cloudinary Generative AI, and Gemini multimodal OCR fallbacks.",
-      color: "#6366F1",
-      bgGradient: "linear-gradient(145deg, #3730A3, #1E1B4B)",
-      logo: "/projects/visionary-ai/logo.svg",
-      image: "/projects/visionary-ai/screenshots/dashboard.png",
-      video: "/projects/visionary-ai/videos/650918240-99130bc6-1123-431f-a0e2-73ce7a57565d.mp4",
-      screenshots: [
-        "/projects/visionary-ai/screenshots/landing-hero.png",
-        "/projects/visionary-ai/screenshots/dashboard.png",
-        "/projects/visionary-ai/screenshots/article-writer.png",
-        "/projects/visionary-ai/screenshots/summarizer-mindmap.png",
-        "/projects/visionary-ai/screenshots/image-studio.png",
-        "/projects/visionary-ai/screenshots/photo-cleanup.png",
-        "/projects/visionary-ai/screenshots/resume-builder.png",
-        "/projects/visionary-ai/screenshots/resume-auditor.png",
-        "/projects/visionary-ai/screenshots/admin-dashboard.png",
-        "/projects/visionary-ai/screenshots/community-feed.png",
-        "/projects/visionary-ai/screenshots/quick-code.png",
-        "/projects/visionary-ai/screenshots/my-creations.png",
-        "/projects/visionary-ai/screenshots/auth-modal.png"
-      ],
-      tags: ["React 19", "Vite 7", "Tailwind CSS v4", "React Router v7", "Supabase", "PostgreSQL RLS", "Groq LPU", "Google Gemini OCR", "Cloudinary AI", "Stripe", "Razorpay", "Express 5", "Node.js", "Mermaid.js"],
-      featured: true,
-      metrics: [
-        { label: "Inference Engine", value: "Groq LPU" },
-        { label: "Visual Resolution", value: "4K Synthesis" },
-        { label: "ATS Score Calibration", value: "0–100 Rubric" },
-        { label: "Multi-Currency Ramp", value: "USD & INR" }
-      ],
-      features: [
-        "Real-Time SSE Article Writer with streaming Markdown, structured outline staging, auto 16:9 cover generation, and 1-click social repurposing.",
-        "Multi-Source Summarizer & Mindmap ingesting SSRF-protected URLs, YouTube transcripts, and PDFs up to 10MB with interactive Mermaid.js concept graphs.",
-        "Polyglot QuickCode Generator in 8 languages (JS, TS, Python, Java, C++, Go, Rust, SQL) with Big-O complexity headers and sandboxed execution simulator.",
-        "4K AI Image Studio across 8 curated styles with prompt intelligence enhancer, negative prompt injection, and watermark-free Cloudinary CDN delivery.",
-        "Neural Photo Cleanup & Inpainting featuring transparent PNG background stripping and targeted generative object removal.",
-        "Interactive ATS Resume Auditor & Builder Studio with Gemini multimodal OCR fallback for scanned PDFs, Google XYZ bullet optimizer, live A4 WYSIWYG canvas, and DOCX/PDF export.",
-        "Community Discovery Feed with public creations gallery, real-time likes, and shareable deep-link pages with OpenGraph metadata.",
-        "Dual-Currency Subscription Engine supporting Stripe (USD) and Razorpay (INR) with HMAC signature verified webhooks and VIP promo bypass.",
-        "Executive Admin Control Center tracking MRR, token telemetry, infrastructure cost estimation, and user quota moderation."
-      ],
-      platforms: ["Cloudflare Pages (Client)", "Render Cloud (Express 5 API)", "Cloudinary Media CDN"],
-      links: {
-        live: "https://visionary-nextgen-ai.pages.dev/",
-        github: "https://github.com/Aniket-Meshram-dev/Visionary-AI"
       }
     },
     {
@@ -324,62 +329,57 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
-      id: "krishimitra-ai",
+      id: "visionary-ai",
       num: "05",
-      slug: "krishimitra-ai-precision-agriculture-platform",
-      title: "KrishiMitra AI",
-      category: "Precision Agriculture & Tri-Portal AI Ecosystem",
-      date: "2026",
-      description: "Production-deployed Maharashtra precision agriculture platform featuring a 142-class dual-ONNX leaf disease scanner (90% clinical safety gate), 39-crop Random Forest recommender, RapidOCR soil card scorer, grounded MPKV/ICAR RAG voice assistant, and live APMC Mandi telemetry.",
-      longDescription: "KrishiMitra AI (कृषी मित्र AI) is a production-deployed, multi-role Precision Agriculture & Farmer Advisory Ecosystem engineered for Maharashtra's 36 districts. Built with Next.js 16 (Cloudflare Pages) and a lean containerized FastAPI + ONNX Runtime Docker API (153.6 MB boot RAM on Render), it unifies a 142-class ConvNeXt-Tiny ONNX disease scanner paired with a lazy 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate, a 39-crop Random Forest agro-climatic recommender with ICAR STCR fertilizer plans, RapidOCR Soil Health Card lab scoring (0–100 index), a grounded MPKV/ICAR RAG chatbot with trilingual (English / Marathi / Hindi) voice I/O, live MET Norway/OpenWeather spray windows, data.gov.in APMC Mandi spreads, and real-time consultation workflows across Farmers, KVK Extension Officers, and Platform Administrators.",
-      color: "#16A34A",
-      bgGradient: "linear-gradient(145deg, #166534, #052E16)",
-      logo: "/projects/krishimitra-ai/logo.svg",
-      image: "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
-      video: "/projects/krishimitra-ai/videos/krishimitra-walkthrough.mp4",
+      slug: "visionary-ai-creative-career-platform",
+      title: "Visionary.ai",
+      category: "Full-Stack Multi-Model Generative AI Platform",
+      date: "2025",
+      description: "Enterprise-grade generative AI & career ecosystem unifying real-time SSE article streaming, 4K image synthesis, neural photo cleanup, ATS resume engineering, and dual-currency billing into a single hub.",
+      longDescription: "Visionary.ai is an enterprise-grade, full-stack AI platform unifying high-velocity generative text streaming, 4K visual synthesis, neural photo inpainting, interactive ATS resume engineering, and multi-currency billing into a single cohesive creative and career ecosystem. Powered by Groq LPU inference, Supabase PostgreSQL with Row Level Security, Cloudinary Generative AI, and Gemini multimodal OCR fallbacks.",
+      color: "#6366F1",
+      bgGradient: "linear-gradient(145deg, #3730A3, #1E1B4B)",
+      logo: "/projects/visionary-ai/logo.svg",
+      image: "/projects/visionary-ai/screenshots/dashboard.png",
+      video: "/projects/visionary-ai/videos/650918240-99130bc6-1123-431f-a0e2-73ce7a57565d.mp4",
       screenshots: [
-        "/projects/krishimitra-ai/screenshots/01-landing-hero.png",
-        "/projects/krishimitra-ai/screenshots/02-farmer-dashboard.png",
-        "/projects/krishimitra-ai/screenshots/03-disease-scanner.png",
-        "/projects/krishimitra-ai/screenshots/04-crop-advisory.png",
-        "/projects/krishimitra-ai/screenshots/05-officer-desk.png",
-        "/projects/krishimitra-ai/screenshots/06-grounded-ai-chatbot.png",
-        "/projects/krishimitra-ai/screenshots/07-soil-health-ocr.png",
-        "/projects/krishimitra-ai/screenshots/08-mandi-prices.png",
-        "/projects/krishimitra-ai/screenshots/09-weather-spray-advisory.png",
-        "/projects/krishimitra-ai/screenshots/10-expert-consultation.png",
-        "/projects/krishimitra-ai/screenshots/11-government-schemes.png",
-        "/projects/krishimitra-ai/screenshots/12-farm-queries-history.png",
-        "/projects/krishimitra-ai/screenshots/13-beginner-audio-guide.png",
-        "/projects/krishimitra-ai/screenshots/14-officer-consultations.png",
-        "/projects/krishimitra-ai/screenshots/15-district-surveillance.png",
-        "/projects/krishimitra-ai/screenshots/16-admin-dashboard.png",
-        "/projects/krishimitra-ai/screenshots/17-admin-farmers-directory.png",
-        "/projects/krishimitra-ai/screenshots/18-admin-reports-analytics.png",
-        "/projects/krishimitra-ai/screenshots/19-auth-login-portal.png"
+        "/projects/visionary-ai/screenshots/landing-hero.png",
+        "/projects/visionary-ai/screenshots/dashboard.png",
+        "/projects/visionary-ai/screenshots/article-writer.png",
+        "/projects/visionary-ai/screenshots/summarizer-mindmap.png",
+        "/projects/visionary-ai/screenshots/image-studio.png",
+        "/projects/visionary-ai/screenshots/photo-cleanup.png",
+        "/projects/visionary-ai/screenshots/resume-builder.png",
+        "/projects/visionary-ai/screenshots/resume-auditor.png",
+        "/projects/visionary-ai/screenshots/admin-dashboard.png",
+        "/projects/visionary-ai/screenshots/community-feed.png",
+        "/projects/visionary-ai/screenshots/quick-code.png",
+        "/projects/visionary-ai/screenshots/my-creations.png",
+        "/projects/visionary-ai/screenshots/auth-modal.png"
       ],
-      tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Python 3.11", "FastAPI", "ONNX Runtime", "Scikit-Learn", "RapidOCR", "Google Gemini", "SQLAlchemy ORM", "Neon PostgreSQL", "Cloudinary", "Recharts", "Cloudflare Pages", "Docker"],
+      tags: ["React 19", "Vite 7", "Tailwind CSS v4", "React Router v7", "Supabase", "PostgreSQL RLS", "Groq LPU", "Google Gemini OCR", "Cloudinary AI", "Stripe", "Razorpay", "Express 5", "Node.js", "Mermaid.js"],
       featured: true,
       metrics: [
-        { label: "Disease Vision Scope", value: "142 Classes" },
-        { label: "Clinical Safety Gate", value: ">= 90% Conf" },
-        { label: "Maharashtra Coverage", value: "36 Districts" },
-        { label: "ONNX Boot Footprint", value: "153.6 MB RAM" }
+        { label: "Inference Engine", value: "Groq LPU" },
+        { label: "Visual Resolution", value: "4K Synthesis" },
+        { label: "ATS Score Calibration", value: "0–100 Rubric" },
+        { label: "Multi-Currency Ramp", value: "USD & INR" }
       ],
       features: [
-        "Dual-ONNX Leaf Disease Scanner combining timm_convnext_tiny (142 pathology classes) with a lazy-loaded 4-class Orange Specialist model under a strict >= 90% clinical confidence safety gate.",
-        "Grounded MPKV / ICAR RAG Assistant retrieving verified regional research documents (ICAR-CCRI Nagpur, MPKV Rahuri, NRCG Pune) with Web Speech STT and pinned hi-IN TTS audio playback.",
-        "39-Crop Random Forest & ICAR STCR Advisory matching soil NPK, pH, rainfall, and NARP agro-zones to district APMC rates and Urea/DAP/SOP fertilizer bag plans.",
-        "Soil Health Card OCR & 100-Point Lab Scorer powered by RapidOCR with zero-fabrication safeguards and targeted biofertilizer, lime, or gypsum amendment plans.",
-        "Hyper-Local Weather & Spray Guard delivering GPS auto-detection, 24h temperature/rain curves, wind-speed spray suitability, and 7-day forecasts across 36 districts.",
-        "Live APMC Mandi Intelligence syncing Agmarknet data.gov.in arrivals with Min/Modal/Max Recharts spreads, saved-crop highlights, and CSV exports.",
-        "Tri-Role Consultation Loop connecting Farmers, accredited KVK Extension Officers (district ticket claiming & treatment prescriptions), and Platform Administrators.",
-        "Government Schemes Matcher & Beginner Audio Guide filtering MahaDBT/PM-KISAN/Namo Shetkari eligibility alongside one-tap spoken instructions for first-time smartphone users."
+        "Real-Time SSE Article Writer with streaming Markdown, structured outline staging, auto 16:9 cover generation, and 1-click social repurposing.",
+        "Multi-Source Summarizer & Mindmap ingesting SSRF-protected URLs, YouTube transcripts, and PDFs up to 10MB with interactive Mermaid.js concept graphs.",
+        "Polyglot QuickCode Generator in 8 languages (JS, TS, Python, Java, C++, Go, Rust, SQL) with Big-O complexity headers and sandboxed execution simulator.",
+        "4K AI Image Studio across 8 curated styles with prompt intelligence enhancer, negative prompt injection, and watermark-free Cloudinary CDN delivery.",
+        "Neural Photo Cleanup & Inpainting featuring transparent PNG background stripping and targeted generative object removal.",
+        "Interactive ATS Resume Auditor & Builder Studio with Gemini multimodal OCR fallback for scanned PDFs, Google XYZ bullet optimizer, live A4 WYSIWYG canvas, and DOCX/PDF export.",
+        "Community Discovery Feed with public creations gallery, real-time likes, and shareable deep-link pages with OpenGraph metadata.",
+        "Dual-Currency Subscription Engine supporting Stripe (USD) and Razorpay (INR) with HMAC signature verified webhooks and VIP promo bypass.",
+        "Executive Admin Control Center tracking MRR, token telemetry, infrastructure cost estimation, and user quota moderation."
       ],
-      platforms: ["Cloudflare Pages (Next.js Static Edge)", "Render Docker (FastAPI + ONNX)", "Mobile PWA (EN / MR / HI)"],
+      platforms: ["Cloudflare Pages (Client)", "Render Cloud (Express 5 API)", "Cloudinary Media CDN"],
       links: {
-        live: "https://krishimitra-ai-dw9.pages.dev/",
-        github: "https://github.com/Aniket-Meshram-dev/KrishiMitra-AI"
+        live: "https://visionary-nextgen-ai.pages.dev/",
+        github: "https://github.com/Aniket-Meshram-dev/Visionary-AI"
       }
     }
   ] as Project[],
@@ -540,6 +540,24 @@ export const PORTFOLIO_DATA = {
 
   articles: [
     {
+      id: "art-5",
+      slug: "dual-onnx-vision-and-grounded-rag-precision-agriculture",
+      title: "Fitting 142-Class ONNX Vision & Grounded ICAR RAG into 153 MB RAM for Maharashtra Farmers",
+      excerpt: "How we compressed ConvNeXt-Tiny and Orange Specialist models from 1.1 GB PyTorch down to a 153.6 MB FastAPI ONNX container with a 90% clinical confidence gate and zero-hallucination MPKV/ICAR RAG.",
+      category: "Applied AI & AgriTech",
+      publishDate: "Dec 2026",
+      readTime: "9 min read"
+    },
+    {
+      id: "art-3",
+      slug: "zero-hallucination-curriculum-synthesis",
+      title: "Zero-Hallucination Curriculum Synthesis: Dual-Engine LLM Cascades with Groq & Gemini",
+      excerpt: "How NexLearn AI synthesizes 36+ module academic roadmaps using Groq Llama 3.3 70B, Google Gemini fallback cascades, Zod runtime repair, and automated ELK.js concept mindmaps.",
+      category: "AI & EdTech",
+      publishDate: "2026",
+      readTime: "9 min read"
+    },
+    {
       id: "art-1",
       slug: "sub-200ms-pos-checkout-architecture",
       title: "Architecting a Sub-200ms Retail POS: Atomic Inventory & Offline Held Orders",
@@ -558,15 +576,6 @@ export const PORTFOLIO_DATA = {
       readTime: "7 min read"
     },
     {
-      id: "art-3",
-      slug: "zero-hallucination-curriculum-synthesis",
-      title: "Zero-Hallucination Curriculum Synthesis: Dual-Engine LLM Cascades with Groq & Gemini",
-      excerpt: "How NexLearn AI synthesizes 36+ module academic roadmaps using Groq Llama 3.3 70B, Google Gemini fallback cascades, Zod runtime repair, and automated ELK.js concept mindmaps.",
-      category: "AI & EdTech",
-      publishDate: "2026",
-      readTime: "9 min read"
-    },
-    {
       id: "art-4",
       slug: "multi-modal-generative-ai-workspace",
       title: "Engineering a Multi-Model AI Hub: SSE Streaming, 4K Diffusion & ATS Resume OCR",
@@ -574,15 +583,6 @@ export const PORTFOLIO_DATA = {
       category: "Full-Stack AI",
       publishDate: "2025 – 2026",
       readTime: "8 min read"
-    },
-    {
-      id: "art-5",
-      slug: "dual-onnx-vision-and-grounded-rag-precision-agriculture",
-      title: "Fitting 142-Class ONNX Vision & Grounded ICAR RAG into 153 MB RAM for Maharashtra Farmers",
-      excerpt: "How we compressed ConvNeXt-Tiny and Orange Specialist models from 1.1 GB PyTorch down to a 153.6 MB FastAPI ONNX container with a 90% clinical confidence gate and zero-hallucination MPKV/ICAR RAG.",
-      category: "Applied AI & AgriTech",
-      publishDate: "2026",
-      readTime: "9 min read"
     }
   ] as Article[]
 };

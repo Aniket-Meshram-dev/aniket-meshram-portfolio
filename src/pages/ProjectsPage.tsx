@@ -422,11 +422,11 @@ interface ProjectsPageProps {
 }
 
 const CATEGORIES = [
-  { id: 'all', label: 'All Platforms' },
-  { id: 'ai', label: 'Autonomous AI' },
-  { id: 'enterprise', label: 'Enterprise & POS' },
-  { id: 'fintech', label: 'FinTech & Web3' },
-];
+  { id: 'all', key: 'all' },
+  { id: 'ai', key: 'ai' },
+  { id: 'enterprise', key: 'enterprise' },
+  { id: 'fintech', key: 'fintech' },
+] as const;
 
 function matchesCategory(project: Project, catId: string): boolean {
   if (catId === 'all') return true;
@@ -460,6 +460,11 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
   const setCardRef = useCallback((index: number, el: HTMLDivElement | null) => {
     cardElements.current[index] = el;
   }, []);
+
+  const uniqueTechCount = useMemo(
+    () => new Set(PORTFOLIO_DATA.projects.flatMap((p) => p.tags)).size,
+    []
+  );
 
   // Filtered projects list based on search, category, and active tag
   const filteredProjects = useMemo(() => {
@@ -715,7 +720,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
           </span>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.08]">
             <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-            {isHindi ? '30+ आधुनिक तकनीकें' : '30+ Modern Technologies'}
+            {isHindi ? `${uniqueTechCount} आधुनिक तकनीकें` : `${uniqueTechCount} Technologies`}
           </span>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.08]">
             <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
@@ -743,7 +748,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                       : 'text-zinc-400 hover:text-white hover:bg-white/5'
                   }`}
                 >
-                  <span>{cat.label}</span>
+                  <span>{t.projects.categories[cat.key]}</span>
                   <span
                     className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
                       isSelected ? 'bg-white/20 text-white' : 'bg-white/5 text-zinc-400'
@@ -794,7 +799,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
               <span>Active filters:</span>
               {selectedCategory !== 'all' && (
                 <span className="px-2 py-0.5 rounded-md bg-white/10 border border-white/15 text-white flex items-center gap-1">
-                  Category: {CATEGORIES.find((c) => c.id === selectedCategory)?.label}
+                  Category: {t.projects.categories[CATEGORIES.find((c) => c.id === selectedCategory)?.key || 'all']}
                   <button onClick={() => setSelectedCategory('all')} className="hover:text-red-400 cursor-pointer">✕</button>
                 </span>
               )}

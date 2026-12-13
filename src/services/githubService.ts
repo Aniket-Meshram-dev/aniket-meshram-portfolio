@@ -267,65 +267,74 @@ function getFallbackData(username: string): CompleteGitHubData {
     stats: {
       followers: 1,
       repositories: 6,
-      totalStars: 1,
+      totalStars: 0,
     },
     liveCommits: [
       {
         id: 'commit-0',
         repo: 'KrishiMitra-AI',
         branch: 'main',
-        hash: 'a91f4c2',
-        message: 'feat(ml): 142-class ONNX vision scanner with 90% clinical gate & RAG',
+        hash: 'c349f35',
+        message: 'docs: add comprehensive production README, architecture & showcase',
         time: '1d ago',
         url: `https://github.com/${username}/KrishiMitra-AI`,
       },
       {
         id: 'commit-1',
+        repo: 'aniket-meshram-portfolio',
+        branch: 'main',
+        hash: 'fcae3a4',
+        message: 'feat(projects): add KrishiMitra AI platform, showcase media & case study',
+        time: 'just now',
+        url: `https://github.com/${username}/aniket-meshram-portfolio`,
+      },
+      {
+        id: 'commit-2',
+        repo: 'CoinNova-Trading-Platform',
+        branch: 'main',
+        hash: '3d91cf0',
+        message: 'feat(trading): Limit/Stop-Loss matching engine & AI Trading DNA',
+        time: '1d ago',
+        url: `https://github.com/${username}/CoinNova-Trading-Platform`,
+      },
+      {
+        id: 'commit-3',
         repo: 'NexLearn-AI',
         branch: 'main',
         hash: 'e984cf9',
         message: 'docs: add comprehensive production README and gallery',
-        time: '2d ago',
+        time: '1d ago',
         url: `https://github.com/${username}/NexLearn-AI`,
       },
       {
-        id: 'commit-2',
+        id: 'commit-4',
         repo: 'POS-SYSTEM',
         branch: 'master',
         hash: '7b10fa4',
-        message: 'feat(sync): offline-first indexedDB sync with CRDT logic',
-        time: '5d ago',
+        message: 'feat(pos): sub-200ms barcode checkout & atomic branch inventory sync',
+        time: '1d ago',
         url: `https://github.com/${username}/POS-SYSTEM`,
       },
       {
-        id: 'commit-3',
-        repo: 'CoinNova-Trading-Platform',
-        branch: 'main',
-        hash: '3d91cf0',
-        message: 'perf(render): GPU instanced orderbook depth chart with dynamic LOD',
-        time: '6d ago',
-        url: `https://github.com/${username}/CoinNova-Trading-Platform`,
-      },
-      {
-        id: 'commit-4',
+        id: 'commit-5',
         repo: 'Visionary-AI',
         branch: 'main',
         hash: 'a4c5821',
-        message: 'feat(vision): WebGPU hardware-accelerated inference pipeline',
-        time: '1w ago',
+        message: 'feat(ai): SSE streaming writer, 4K studio & Gemini ATS resume OCR',
+        time: '1d ago',
         url: `https://github.com/${username}/Visionary-AI`,
       },
     ],
     yearsData: {
       '2026': {
         year: '2026',
-        totalContributions: 149,
+        totalContributions: 242,
         months: [],
         columns: [],
         segmentedMonths: [],
       },
     },
-    availableYears: ['2026', '2025', '2024'],
+    availableYears: ['2026', '2025', '2024', '2023'],
     lastUpdated: Date.now(),
   };
 }
@@ -337,7 +346,7 @@ export async function fetchLiveGitHubData(
   targetUsername?: string
 ): Promise<CompleteGitHubData> {
   const username = targetUsername || DEFAULT_GITHUB_USERNAME;
-  const cacheKey = `gh_cache_v3_${username.toLowerCase()}`;
+  const cacheKey = `gh_cache_v4_${username.toLowerCase()}`;
 
   // 1. Check LocalStorage Cache
   if (typeof window !== 'undefined') {
@@ -387,7 +396,7 @@ export async function fetchLiveGitHubData(
         avatar_url: p.avatar_url,
         html_url: p.html_url || `https://github.com/${username}`,
         bio: p.bio,
-        public_repos: p.public_repos ?? 5,
+        public_repos: p.public_repos ?? 6,
         followers: p.followers ?? 1,
         following: p.following ?? 0,
       };
@@ -510,7 +519,7 @@ export async function fetchLiveGitHubData(
               lData.contributions
             );
             const segmentedMonths = buildSegmentedMonths(lData.contributions);
-            const total = lData.total?.lastYear || 149;
+            const total = lData.total?.lastYear || 242;
             yearsData['2026'] = {
               year: '2026',
               totalContributions: total,

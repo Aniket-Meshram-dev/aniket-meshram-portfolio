@@ -37,14 +37,14 @@ export const ROUTE_SEO_MAP: Record<string, PageSEOMeta> = {
   '/': {
     title: 'Aniket Meshram | Software Engineer & Full-Stack Developer',
     description:
-      'Official portfolio of Aniket Meshram, Software Engineer & Full-Stack Developer specializing in high-performance web systems, Next.js 16, and Spring Boot.',
+      'Official portfolio of Aniket Meshram, Software Engineer & Full-Stack Developer specializing in high-performance web systems, Next.js 16, Spring Boot, and Applied AI.',
     canonicalPath: '/',
     ogType: 'website',
   },
   '/projects': {
     title: 'Production Projects Archive | Aniket Meshram',
     description:
-      'Explore scalable production platforms, autonomous AI cascades, sub-200ms POS engines, and crypto trading terminals engineered by Aniket Meshram.',
+      'Explore scalable production platforms: KrishiMitra AI precision agriculture, NexLearn AI, sub-200ms NexPOS, CoinNova trading terminal, and Visionary.ai.',
     canonicalPath: '/projects',
     ogType: 'website',
   },
@@ -148,7 +148,7 @@ export function generateBlogPostingSchema(article: BlogArticleContent) {
     description: article.excerpt,
     url: fullUrl,
     datePublished: '2026-01-15',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     author: {
       '@type': 'Person',
       name: SITE_CONFIG.author,

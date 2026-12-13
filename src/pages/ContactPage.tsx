@@ -24,7 +24,7 @@ const QUICK_TEMPLATES = [
     label: '💼 SDE Opportunity',
     topic: 'Full-time role',
     message:
-      "Hi Aniket, I came across your portfolio and was impressed by your full-stack engineering work on NexPOS and NexLearn AI. I'd love to discuss a Software Engineer / Full-Stack Developer role with you.",
+      "Hi Aniket, I came across your portfolio and was impressed by your full-stack and applied AI work on KrishiMitra AI, NexLearn AI, and NexPOS. I'd love to discuss a Software Engineer / Full-Stack Developer role with you.",
   },
   {
     id: 'freelance',
