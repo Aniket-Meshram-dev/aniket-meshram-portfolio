@@ -51,5 +51,8 @@ MAAL/
 INFORMATION/
 scripts/
 
+# Local role-specific resume drafts
+Aniket_Meshram_Peoplebox_QA_Resume.*
+
 # Root-level screenshot verification images (preserves images in public/ and src/)
 /*.png

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Portfolio Banner](public/avatar-transparent.png)
+![Portfolio Banner](public/og-card.jpg)
 
 ### **Software Engineer & Full-Stack Developer**
 Crafting high-velocity digital ecosystems, generative AI platforms, and tactile web experiences.
@@ -105,24 +105,25 @@ A state-of-the-art interactive developer portfolio engineered with **React 19**,
 
 ```
 ├── public/                 # Public assets, certificates, images, CV
-│   ├── assets/             # Brand logos, icons, visual assets
-│   ├── certificates/       # PDF certificates & previews
-│   ├── projects/           # Project screenshots & previews
+│   ├── certificates/       # PDF certificates & preview images
+│   ├── projects/           # Project screenshots, walkthrough videos & logos
+│   ├── stickers/           # Interactive anime vinyl stickers for Misc & Wall
 │   ├── Aniket_Meshram_Resume.pdf # Downloadable official ATS resume (PDF)
-│   ├── Aniket_Resume.pdf   # Backward-compatible alias
-│   ├── cv.pdf              # Downloadable resume alias
-│   └── avatar-transparent.png
+│   ├── aniket-meshram.jpg  # Profile portrait
+│   └── og-card.jpg         # OpenGraph social preview card
 ├── src/
 │   ├── components/
-│   │   ├── layout/         # Navbar, Footer, Page layouts
-│   │   ├── sections/       # Hero, About, Projects, GitHub, Contact, Wall
-│   │   └── ui/             # Magnetic, Modals, CommandPalette, BentoCards
-│   ├── context/            # SmoothScroll, SoundEffects, Theme contexts
-│   ├── data/               # Portfolio data, projects, certificates, blogs
-│   ├── hooks/              # Custom React hooks (useLenis, useMediaQuery, etc.)
-│   ├── lib/                # Utility helpers (cn, formatting)
+│   │   ├── layout/         # Navbar, Footer
+│   │   ├── sections/       # Hero, About, Experience, Projects, Skills, GitHub, Achievements, Misc, Wall, Contact
+│   │   ├── seo/            # Route-level SEO metadata manager
+│   │   └── ui/             # Magnetic, Modals, CommandPalette, BentoCards, OrbitalSphere
+│   ├── context/            # SmoothScroll, Language, Theme contexts
+│   ├── data/               # Portfolio data, projects, certificates, blogs, translations, wall data
+│   ├── lib/                # Supabase client & contact helpers
+│   ├── pages/              # Home, Projects, ProjectDetail, Blog, Wall, Contact pages
 │   ├── services/           # GitHub API services
 │   ├── styles/             # Global CSS and custom animations
+│   ├── utils/              # SEO configuration
 │   ├── App.tsx             # Root application component
 │   └── main.tsx            # Entry point
 ├── index.html              # HTML template
